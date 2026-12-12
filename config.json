@@ -1,0 +1,314 @@
+{
+  "_README": "ONE config file drives the whole tracker (scraper + dashboard). Edit it by hand, or generate it from your CV using docs/cv-to-config-prompt.md. After editing, commit it and re-run the workflows. All matching is case-insensitive substring on the JOB TITLE unless noted.",
+
+  "profile": {
+    "title": "ML / AI / Data Science Job Tracker",
+    "subtitle": "SF Bay Area · Remote (US)",
+    "emoji": "🤖"
+  },
+
+  "keywords": {
+    "_comment": "A job TITLE is kept if it contains any of these. Use full words; multi-word phrases match as substrings.",
+    "include": [
+      "machine learning engineer", "ml engineer", "machine learning", "ml platform",
+      "machine learning platform", "ml infrastructure", "machine learning infrastructure",
+      "mlops", "ml ops", "machine learning operations", "applied machine learning",
+      "applied ai", "applied ml", "ai engineer", "artificial intelligence engineer",
+      "ai software engineer", "ai product engineer", "ai platform", "ai infrastructure",
+      "senior ai", "staff ai", "principal ai", "founding ai",
+      "senior machine learning", "staff machine learning", "principal machine learning",
+      "founding machine learning",
+      "deep learning", "deep learning engineer", "nlp engineer", "natural language processing",
+      "computer vision", "recommendation systems", "recommender systems",
+      "reinforcement learning",
+      "llm", "llm engineer", "large language model", "genai", "gen ai", "generative ai",
+      "foundation model", "frontier model",
+      "agentic", "ai agent", "ai agents", "agent engineer", "multi-agent", "multi agent",
+      "forward deployed", "forward-deployed", "forward deploy",
+      "solutions architect", "solution architect", "ai architect", "ml architect",
+      "machine learning architect", "genai architect", "ai solutions",
+      "applied scientist", "applied research scientist", "machine learning scientist",
+      "ml scientist", "data scientist", "data science", "decision scientist",
+      "research scientist", "research engineer", "ai research", "ai researcher",
+      "machine learning researcher",
+      "ml",
+      ", ai", "- ai", "(ai", "/ai", "ai developer", "ai software", "ai application"
+    ],
+    "_exclude_comment": "Titles containing any of these are dropped. Covers junior/intern, analyst roles, ETL & data-engineering, QA, sales, frontend, recruiting, people-management (IC-only), non-tech wet-lab science, and non-AI enterprise/architect flavors.",
+    "exclude": [
+      "intern", "internship", "co-op", "coop", "trainee", "apprentice", "new grad", "newgrad",
+      "graduate program", "entry level", "entry-level", "junior", "jr.", "jr ",
+      "postdoc", "postdoctoral", "phd student", "research assistant", "teaching assistant",
+      "volunteer", "unpaid", "lab technician",
+
+      "analyst", "data entry", "data-entry",
+
+      "data engineer", "analytics engineer", "etl", "data warehouse", "data pipeline",
+      "database administrator", "dba", "sql developer", "bi developer", "tableau",
+      "power bi", "informatica", "hadoop",
+
+      "qa engineer", "qa analyst", "qa specialist", "qa lead", "qa manager",
+      "quality assurance", "sdet", "test engineer", "test automation",
+
+      "sales", "account executive", "business development", "pre-sales", "presales",
+      "customer success", "solutions consultant",
+
+      "frontend", "front-end", "front end", "ui engineer", "ui developer", "web developer",
+
+      "recruiter", "talent acquisition", "staffing",
+
+      "manager", "director", "head of", "vice president", "vp ", "vp,", "chief ",
+
+      "toxicolog", "epidemiolog", "clinical research", "clinical trial", "clinical scientist",
+      "in vivo", "in vitro", "wet lab", "oncology", "chemistr", "materials science",
+      "microbiolog", "pharmacolog", "veterinar", "ecolog", "wildlife", "environmental scientist",
+
+      "sap ", "salesforce", "servicenow", "pega ", "guidewire", "netsuite", "oracle erp",
+      "dynamics 365", "workday ", "network engineer", "network architect", "security architect",
+      "storage architect", "cisco", "firewall", "mainframe", "vmware", "sharepoint",
+
+      "html", "xml", "aml"
+    ],
+    "_fuzzy_comment": "Optional fuzzy pre-filter for LinkedIn title matching. When both fuzzy_seniority and fuzzy_domain are non-empty, role_is_relevant() uses these instead of the exact-phrase keywords.include filter. Leave all three empty to use keyword-only matching.",
+    "fuzzy_seniority": [],
+    "fuzzy_domain": [],
+    "fuzzy_exclude": []
+  },
+
+  "search_terms": {
+    "_comment": "Queries sent to the job boards' search boxes. Broader than 'keywords' (which then filters the titles).",
+    "linkedin": [
+      "Senior Machine Learning Engineer", "Machine Learning Engineer", "ML Engineer",
+      "AI Engineer", "Applied AI Engineer", "Forward Deployed Engineer",
+      "Generative AI Engineer", "LLM Engineer",
+      "Agentic AI Engineer", "AI Agents Engineer", "ML Platform Engineer",
+      "MLOps Engineer", "AI Infrastructure Engineer",
+      "Applied Scientist", "Senior Applied Scientist",
+      "Senior Data Scientist", "Machine Learning Scientist", "AI Research Engineer",
+      "AI Solutions Architect"
+    ],
+    "indeed": [
+      "machine learning engineer", "ai engineer", "data scientist", "applied scientist",
+      "llm engineer", "generative ai engineer", "forward deployed engineer",
+      "solutions architect", "mlops engineer", "agentic ai engineer"
+    ],
+    "glassdoor": [
+      "machine learning engineer", "ai engineer", "data scientist", "applied scientist",
+      "llm engineer", "generative ai engineer", "mlops engineer", "solutions architect"
+    ],
+    "ziprecruiter": [
+      "machine learning engineer", "ai engineer", "data scientist", "applied scientist",
+      "llm engineer", "generative ai engineer", "mlops engineer", "solutions architect"
+    ],
+    "google_jobs": [
+      "machine learning engineer", "ai engineer", "data scientist", "applied scientist",
+      "llm engineer", "generative ai engineer", "mlops engineer", "solutions architect"
+    ],
+    "hiring_cafe": [
+      "machine learning engineer", "ai engineer", "data scientist", "applied scientist",
+      "llm engineer", "generative ai engineer", "mlops engineer", "solutions architect"
+    ],
+    "calcareers": [
+      "machine learning", "artificial intelligence", "data scientist", "research scientist"
+    ],
+    "usajobs": [
+      "machine learning engineer", "artificial intelligence", "data scientist",
+      "computer scientist", "operations research"
+    ],
+    "governmentjobs": [
+      "machine learning", "artificial intelligence", "data scientist", "information technology"
+    ],
+    "workday": [
+      "machine learning engineer", "ai engineer", "applied scientist", "data scientist"
+    ]
+  },
+
+  "locations": {
+    "_comment": "LinkedIn needs a geoId (find via the guest endpoint; leave blank to let LinkedIn resolve the text). JobSpy-backed boards such as Indeed, Glassdoor, ZipRecruiter, and Google Jobs need a location + country (USA, Australia, Canada, GB...). HiringCafe currently uses its public US SEO route; locations.hiring_cafe is kept for compatibility. The map auto-fits to wherever the jobs are. Owner's 12 US hubs (2026-11-17): Bay Area, Seattle, Austin, Atlanta, Southern California, Research Triangle, Houston, Portland, Charlotte, Miami, Nashville, Richmond. LinkedIn keeps two searches (Bay Area, and US-wide with no remote flag, so on-site hub roles come in too); career-ops' prefilter keeps only the hubs. The JobSpy boards search each hub city.",
+    "linkedin": [
+      { "name": "SF Bay Area",        "location": "San Francisco Bay Area", "geoId": "90000084" },
+      { "name": "United States",      "location": "United States",          "geoId": "103644278" }
+    ],
+    "indeed": [
+      { "location": "San Francisco, CA", "country": "USA" },
+      { "location": "Seattle, WA",       "country": "USA" },
+      { "location": "Austin, TX",        "country": "USA" },
+      { "location": "Atlanta, GA",       "country": "USA" },
+      { "location": "Los Angeles, CA",   "country": "USA" },
+      { "location": "San Diego, CA",     "country": "USA" },
+      { "location": "Raleigh, NC",       "country": "USA" },
+      { "location": "Houston, TX",       "country": "USA" },
+      { "location": "Portland, OR",      "country": "USA" },
+      { "location": "Charlotte, NC",     "country": "USA" },
+      { "location": "Miami, FL",         "country": "USA" },
+      { "location": "Nashville, TN",     "country": "USA" },
+      { "location": "Richmond, VA",      "country": "USA" },
+      { "location": "Remote",            "country": "USA" }
+    ],
+    "glassdoor": [
+      { "location": "San Francisco, CA", "country": "USA" },
+      { "location": "Seattle, WA",       "country": "USA" },
+      { "location": "Austin, TX",        "country": "USA" },
+      { "location": "Atlanta, GA",       "country": "USA" },
+      { "location": "Los Angeles, CA",   "country": "USA" },
+      { "location": "San Diego, CA",     "country": "USA" },
+      { "location": "Raleigh, NC",       "country": "USA" },
+      { "location": "Houston, TX",       "country": "USA" },
+      { "location": "Portland, OR",      "country": "USA" },
+      { "location": "Charlotte, NC",     "country": "USA" },
+      { "location": "Miami, FL",         "country": "USA" },
+      { "location": "Nashville, TN",     "country": "USA" },
+      { "location": "Richmond, VA",      "country": "USA" },
+      { "location": "Remote",            "country": "USA" }
+    ],
+    "ziprecruiter": [
+      { "location": "San Francisco, CA", "country": "USA" },
+      { "location": "Seattle, WA",       "country": "USA" },
+      { "location": "Austin, TX",        "country": "USA" },
+      { "location": "Atlanta, GA",       "country": "USA" },
+      { "location": "Los Angeles, CA",   "country": "USA" },
+      { "location": "San Diego, CA",     "country": "USA" },
+      { "location": "Raleigh, NC",       "country": "USA" },
+      { "location": "Houston, TX",       "country": "USA" },
+      { "location": "Portland, OR",      "country": "USA" },
+      { "location": "Charlotte, NC",     "country": "USA" },
+      { "location": "Miami, FL",         "country": "USA" },
+      { "location": "Nashville, TN",     "country": "USA" },
+      { "location": "Richmond, VA",      "country": "USA" },
+      { "location": "Remote",            "country": "USA" }
+    ],
+    "google_jobs": [
+      { "location": "San Francisco Bay Area", "country": "USA" },
+      { "location": "Seattle, WA",            "country": "USA" },
+      { "location": "Austin, TX",             "country": "USA" },
+      { "location": "Atlanta, GA",            "country": "USA" },
+      { "location": "Los Angeles, CA",        "country": "USA" },
+      { "location": "San Diego, CA",          "country": "USA" },
+      { "location": "Raleigh, NC",            "country": "USA" },
+      { "location": "Houston, TX",            "country": "USA" },
+      { "location": "Portland, OR",           "country": "USA" },
+      { "location": "Charlotte, NC",          "country": "USA" },
+      { "location": "Miami, FL",              "country": "USA" },
+      { "location": "Nashville, TN",          "country": "USA" },
+      { "location": "Richmond, VA",           "country": "USA" },
+      { "location": "Remote",                 "country": "USA" }
+    ],
+    "hiring_cafe": [
+      { "location": "United States" }
+    ],
+    "_linkedin_partitions_comment": "Optional. Used by --linkedin-emit-matrix / --linkedin-backfill-partition for parallel backfill. Each state gets one matrix worker per search term. High-volume states can be day-sliced to work around LinkedIn's ~1000 result/query cap. Leave empty to use single-run backfill (--linkedin-backfill).",
+    "linkedin_partitions": {
+      "states": [],
+      "high_volume": {
+        "locations": [],
+        "day_slices": true
+      }
+    }
+  },
+
+  "location_filter": {
+    "_comment": "Case-insensitive substrings matched against a job's location text. Used to post-filter boards that don't support geo-scoping at the API level: the curated direct-ATS sweep, and NEOGOV/GovernmentJobs.com (a nationwide board). Keep this in sync with your locations.* entries above. Owner's 12 US hubs plus remote (2026-11-17): Bay Area, Seattle, Austin, Atlanta, Southern California, Research Triangle, Houston, Portland, Charlotte, Miami, Nashville, Richmond.",
+    "terms": [
+      "remote", "hybrid", "work from home", "telecommute", "anywhere", "distributed",
+      "san francisco", "south san francisco", "bay area", "oakland", "berkeley",
+      "emeryville", "alameda", "san leandro", "palo alto", "mountain view", "menlo park",
+      "sunnyvale", "santa clara", "san jose", "cupertino", "los altos", "los gatos",
+      "saratoga", "campbell", "milpitas", "san mateo", "foster city", "belmont, ca",
+      "san carlos", "redwood city", "burlingame", "brisbane, ca", "daly city", "pacifica",
+      "half moon bay", "san bruno", "fremont", "newark, ca", "union city, ca", "hayward",
+      "pleasanton", "livermore", "dublin, ca", "san ramon", "walnut creek", "concord, ca",
+      "richmond, ca", "vallejo", "fairfield, ca", "san rafael", "novato", "sausalito",
+      "mill valley", "stanford",
+      "seattle", "bellevue", "redmond", "kirkland",
+      "austin",
+      "atlanta", "alpharetta",
+      "los angeles", "santa monica", "culver city", "playa vista", "el segundo", "irvine", "san diego",
+      "raleigh", "durham", "cary, nc", "research triangle",
+      "houston", "the woodlands",
+      "portland, or", "hillsboro", "beaverton",
+      "charlotte",
+      "miami", "fort lauderdale",
+      "nashville",
+      "richmond, va"
+    ]
+  },
+
+  "google_jobs": {
+    "_comment": "Optional exact Google Jobs queries. Leave empty to auto-build queries such as '<term> jobs near <location> since yesterday' from search_terms.google_jobs and locations.google_jobs. If the free JobSpy path is blocked, set SERPAPI_API_KEY or OXYLABS_USERNAME/OXYLABS_PASSWORD as GitHub Actions secrets for an API fallback.",
+    "queries": [],
+    "serpapi_api_key": "",
+    "oxylabs_username": "",
+    "oxylabs_password": ""
+  },
+
+  "jobspy": {
+    "_comment": "Optional. Prefer JOBSPY_PROXIES as a GitHub Actions secret/env var for private proxy credentials. Use only if JobSpy-backed boards are blocked.",
+    "proxies": [],
+    "user_agent": ""
+  },
+
+  "hiring_cafe": {
+    "_comment": "Uses HiringCafe's public SSR /jobs/<query> pages. max_pages caps SEO pagination per query; the public route currently defaults to United States.",
+    "max_pages": 3
+  },
+
+  "csucareers": {
+    "_comment": "Pagination depth for the CSU Careers board (read by scrape_jobs.py as csucareers.max_pages).",
+    "max_pages": 2
+  },
+
+  "employers": {
+    "_priority_comment": "Optional. Companies worth a daily 'priority' digest even on a quiet day (case-insensitive substring match on the company name). Kept to ~20 because the digest runs ONE LinkedIn search PER ENTRY - a long list makes the run impractically slow. Trim or extend freely.",
+    "priority": [
+      "OpenAI", "Anthropic", "Google DeepMind", "Google", "Meta", "NVIDIA", "Microsoft",
+      "Apple", "Amazon", "Palantir", "Scale AI", "Anduril", "Sierra", "Glean",
+      "Databricks", "Snowflake", "Hugging Face", "Stripe", "Figma", "Waymo", "Tesla",
+      "Perplexity"
+    ],
+    "_exclude_comment": "Optional. Drop roles from these companies even if the title matches (case-insensitive substring). Used here to remove staffing/recruiting agencies that repost the same roles.",
+    "exclude": [
+      "jobot", "cybercoders", "robert half", "teksystems", "insight global", "randstad",
+      "adecco", "kforce", "aerotek", "motion recruitment", "harnham", "dice",
+      "brooks recruiting", "actalent", "judge group", "modis", "experis", "manpowergroup",
+      "beacon hill", "addison group", "signature consultants", "talener", "hirewell"
+    ]
+  },
+
+  "priority_topics": {
+    "_comment": "Optional. Roles touching these get a gold ★ + a 'Priority topics' filter on the dashboard. [name, regex] pairs.",
+    "terms": [
+      ["LLM / GenAI", "\\bllm\\b|large language model|genai|gen ai|generative ai|foundation model|frontier model"],
+      ["Agentic / AI Agents", "agentic|ai agents?\\b|multi[\\s-]?agent|function calling|tool use|\\bmcp\\b"],
+      ["Forward-deployed / Applied AI", "forward[\\s-]?deployed|applied ai|applied ml|solutions? architect|field engineer"],
+      ["ML Platform / MLOps", "ml ?platform|\\bmlops\\b|ml (infrastructure|infra)|model serving|inference|feature store"],
+      ["Data / Applied Science", "data scien|applied scientist|research scientist|decision scientist"],
+      ["Deep Learning / Model Training", "deep learning|neural|transformer|fine[\\s-]?tun|reinforcement learning|\\brlhf\\b|distributed training"]
+    ]
+  },
+
+  "role_categories": {
+    "_comment": "Dashboard 'Role' filter buckets, applied top-to-bottom to each title (first match wins). [name, regex] pairs.",
+    "terms": [
+      ["Agentic / AI Agents", "agentic|ai agents?\\b|multi[\\s-]?agent|agent engineer|tool use|function calling"],
+      ["LLM / GenAI", "\\bllm\\b|large language model|genai|gen ai|generative ai|foundation model|frontier model"],
+      ["Solutions Architect", "solutions? architect|ai architect|ml architect|machine learning architect|genai architect"],
+      ["Forward Deployed / Applied AI", "forward[\\s-]?deployed|applied ai|applied ml|field engineer|customer engineer"],
+      ["ML Platform / MLOps", "ml ?platform|\\bmlops\\b|ml (infrastructure|infra)|ai (infrastructure|infra)|model serving|inference|feature store|platform engineer"],
+      ["Data Science", "data scien|decision scientist"],
+      ["Applied Science / Research", "applied scientist|research scientist|machine learning scientist|\\bscientist\\b"],
+      ["AI / ML Engineering", "ai engineer|machine learning engineer|\\bml engineer\\b|artificial intelligence engineer|deep learning|natural language|\\bnlp\\b|computer vision|machine learning|recommendation|reinforcement learning"],
+      ["Leadership / Management", "manager|director|head of|\\blead\\b|principal|staff"],
+      ["Other Engineering", "engineer|developer|architect|programmer|technical"]
+    ]
+  },
+
+  "notify": {
+    "_comment": "Pushover phone alerts (optional; needs PUSHOVER_TOKEN/USER secrets). NOTE: notify.py reads the threshold from the NOTIFY_MIN_FIT repository variable, not from min_fit below; the weekly digest is gated by the WEEKLY_DIGEST_PUSHOVER variable. Only weekly_digest.days is read from this file.",
+    "min_fit": 75,
+    "weekly_digest": {
+      "_comment": "Optional weekly Pushover brief. Prefer enabling via the WEEKLY_DIGEST_PUSHOVER repository variable so forks stay quiet by default.",
+      "enabled": false,
+      "days": 7
+    }
+  }
+}

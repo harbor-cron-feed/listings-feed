@@ -1,0 +1,5 @@
+pytest>=8.0
+jsonschema>=4.18  # schema tests; includes referencing
+pyflakes  # sync-upstream.sh half-merge check
+pyyaml  # tests that run workflow steps
+-r ../requirements-marketing.txt  # tests/test_marketing_digest.py needs python-jobspy (pandas)

@@ -1,0 +1,71 @@
+name: Sync from upstream
+
+# Pull the latest scraper/dashboard improvements from the source template repo.
+# Uses MERGE (not rebase) with -X ours so the fork's personal files always win:
+#
+#   git merge -X ours  →  "ours" = this fork's branch  →  fork keeps its files ✓
+#   git rebase -X ours →  "ours" = the upstream state   →  upstream deletions win ✗
+#
+# Upstream once had config.json tracked and later deleted it. A rebase would
+# replay that delete commit and wipe the daughter's personalized config.json.
+# Merge with -X ours resolves that modify/delete conflict in the fork's favour.
+# .gitattributes also marks config.json and scoring_profile.json as merge=ours
+# for belt-and-suspenders protection.
+#
+# output/ is per-repo scraped data, never code, and always stays exactly as
+# this fork has it. So do this workflow and the script it runs: upstream
+# edits to them are never merged in, so they can't break future syncs. The merge logic lives in scripts/sync-upstream.sh so it
+# can also be run by hand from a local clone.
+#
+# The fork will show "N commits ahead, M commits behind" in GitHub's UI — that
+# is expected and harmless. Use this workflow (not the "Sync fork" UI button)
+# to stay current; the button offers "Discard N commits" which would delete
+# your config.
+#
+# UPSTREAM SOURCE: https://github.com/ScottCoffin/Job_Scraper
+# Do NOT point this at your own personal fork.
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # Mondays 06:00 UTC — weekly check for improvements
+  workflow_dispatch:        # or run manually any time via Actions tab
+
+concurrency:
+  group: job-scraper-commit-push
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Merge upstream code improvements
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          # The default GITHUB_TOKEN can never push changes under
+          # .github/workflows/, and upstream updates often touch them. Add a
+          # SYNC_TOKEN secret (fine-grained PAT on this repo with Contents and
+          # Workflows read/write) so those syncs can push. Without it, syncs
+          # that don't touch workflows still work.
+          token: ${{ secrets.SYNC_TOKEN || github.token }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install merge checker
+        # scripts/sync-upstream.sh uses pyflakes to refuse merges that leave
+        # names undefined in code this fork has customized.
+        run: pip install pyflakes
+
+      - name: Merge from upstream
+        run: |
+          git config user.name  "${{ github.actor }}"
+          git config user.email "${{ github.actor }}@users.noreply.github.com"
+          bash scripts/sync-upstream.sh
