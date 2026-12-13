@@ -102,6 +102,7 @@
 
 ### [Senior Applied Scientist, New Initiatives](https://www.linkedin.com/jobs/view/4501719254/) — Amazon
 - 📍 **Location:** Sunnyvale, CA
+- 💰 **Salary:** $173,000-$259,000 annually
 - 🕒 **Posted:** 2026-12-12
 
 ### [Principal Software Engineer, ML & Media Infra](https://www.linkedin.com/jobs/view/4485224321/) — Pinterest
