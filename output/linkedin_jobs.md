@@ -1,118 +1,142 @@
 # 🔥 LinkedIn — ML / AI / Data Science Roles
-*Last updated: 2026-12-14 03:31 UTC*
+*Last updated: 2026-12-14 06:29 UTC*
 
-**24 new role(s)** since last run · 24 total in last 4h
+**31 new role(s)** since last run · 33 total in last 4h
 
-### [Technical Staff, AI Architect](https://www.linkedin.com/jobs/view/4500925919/) — Dell Technologies
-- 📍 **Location:** Santa Clara, CA
+### [Principal Perception and AI Engineer](https://www.linkedin.com/jobs/view/4490961125/) — Autodesk
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-14
 
-### [Generative AI Engineer](https://www.linkedin.com/jobs/view/4480127253/) — Atlantic Partners Corporation
-- 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $200,000.00/yr - $300,000.00/yr
+### [Principal Perception and AI Engineer](https://www.linkedin.com/jobs/view/4490947673/) — Autodesk
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-14
 
-### [Quantitative ML Researcher (F1F1140)](https://www.linkedin.com/jobs/view/4501912210/) — Referment
+### [AI and Data Science Specialist](https://www.linkedin.com/jobs/view/4500247551/) — AtkinsRéalis
+- 📍 **Location:** Tallahassee, FL
+- 💰 **Salary:** $115,000 - $130,000 annually
+- 🕒 **Posted:** 2026-12-14
+
+### [Senior Software Engineer (Applied AI)](https://www.linkedin.com/jobs/view/4500935981/) — Traba
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $275,000.00/yr - $300,000.00/yr
 - 🕒 **Posted:** 2026-12-14
 
-### [AI/ML engineer II](https://www.linkedin.com/jobs/view/4485016016/) — Blue Origin
-- 📍 **Location:** Greater Seattle Area
-- 💰 **Salary:** $134,961.00 - $188,945.40
+### [AI/ML Scientist - Physical AI, Autonomous Systems](https://www.linkedin.com/jobs/view/4499938481/) — Siemens Healthineers
+- 📍 **Location:** Princeton, NJ
+- 💰 **Salary:** $159,000 - $218,625
 - 🕒 **Posted:** 2026-12-14
 
-### [12+ Year Applied .Net AI Engineering Lead - Full Stack - Tampa/Dallas/Nashville](https://www.linkedin.com/jobs/view/4499939126/) — Bright Vision Technologies
-- 📍 **Location:** Dallas, TX
+### [Founding Engineer, AI](https://www.linkedin.com/jobs/view/4501906788/) — Kingdom
+- 📍 **Location:** Brooklyn, NY
+- 💰 **Salary:** $200,000.00/yr - $250,000.00/yr
 - 🕒 **Posted:** 2026-12-14
 
-### [Research Scientist, Soft Matter Simulations](https://www.linkedin.com/jobs/view/4500932548/) — Crosslinked
-- 📍 **Location:** Cambridge, MA
-- 💰 **Salary:** $176k – $304k
+### [AI Engineer (Enterprise)](https://www.linkedin.com/jobs/view/4500930879/) — Digital Waffle
+- 📍 **Location:** New York, United States
 - 🕒 **Posted:** 2026-12-14
 
-### [Data Scientist – Digital Analytics & Customer Experience- Locals Only --- Hybrid role - W2 ONLY](https://www.linkedin.com/jobs/view/4499886238/) — Zillion Technologies, Inc.
-- 📍 **Location:** Vienna, VA
-- 💰 **Salary:** $70.00/hr - $80.00/hr
+### [Senior AI Security Automation Engineer](https://www.linkedin.com/jobs/view/4499927952/) — Anagh Technologies Inc
+- 📍 **Location:** Phoenix, AZ
 - 🕒 **Posted:** 2026-12-14
 
-### [Research Scientist - Label Printing and Packaging](https://www.linkedin.com/jobs/view/4501799758/) — Warker LLC
-- 📍 **Location:** Batavia, OH
+### [Principal Python Engineer — ML Infrastructure](https://www.linkedin.com/jobs/view/4501799961/) — Alignerr
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $50.00/hr - $75.00/hr
 - 🕒 **Posted:** 2026-12-14
 
-### [Forward Deployed Engineer (FDE)](https://www.linkedin.com/jobs/view/4500927622/) — Digital Waffle
-- 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $180K–$275K
-- 🕒 **Posted:** 2026-12-13
+### [Principal Python Engineer — ML Infrastructure](https://www.linkedin.com/jobs/view/4501907611/) — Alignerr
+- 📍 **Location:** Austin, TX
+- 💰 **Salary:** $50.00/hr - $75.00/hr
+- 🕒 **Posted:** 2026-12-14
 
-### [Sr. Clinical Data Scientist](https://www.linkedin.com/jobs/view/4499920849/) — Summit Therapeutics, Inc.
-- 📍 **Location:** Palo Alto, CA
-- 💰 **Salary:** $148,000 - $188,000 USD
-- 🕒 **Posted:** 2026-12-13
+### [Software Engineer – Machine Learning (AI Training)](https://www.linkedin.com/jobs/view/4501905716/) — Alignerr
+- 📍 **Location:** Seattle, WA
+- 💰 **Salary:** $90.00/hr - $120.00/hr
+- 🕒 **Posted:** 2026-12-14
 
-### [Senior AI Scientist](https://www.linkedin.com/jobs/view/4497900303/) — Vanguard
-- 📍 **Location:** Charlotte, NC
-- 🕒 **Posted:** 2026-12-13
+### [Software Engineer – Machine Learning (AI Training)](https://www.linkedin.com/jobs/view/4501917384/) — Alignerr
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $90.00/hr - $120.00/hr
+- 🕒 **Posted:** 2026-12-14
 
-### [Senior AI Scientist](https://www.linkedin.com/jobs/view/4497486745/) — Vanguard
-- 📍 **Location:** Dallas, TX
-- 🕒 **Posted:** 2026-12-13
+### [Forward Deployed Engineer (up to $280k)](https://www.linkedin.com/jobs/view/4501906959/) — Dex
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-14
 
-### [Senior Robotics Software Engineer, Air Vehicle Autonomy](https://www.linkedin.com/jobs/view/4501795873/) — Anduril Industries
-- 📍 **Location:** Washington, DC
-- 💰 **Salary:** $191,000—$254,000 USD
-- 🕒 **Posted:** 2026-12-13
+### [Data Scientist (Masters)](https://www.linkedin.com/jobs/view/4501902801/) — Alignerr
+- 📍 **Location:** Atlanta, GA
+- 💰 **Salary:** $40.00/hr - $80.00/hr
+- 🕒 **Posted:** 2026-12-14
 
-### [SA Data Solutions Architect](https://www.linkedin.com/jobs/view/4501910113/) — Airgas
-- 📍 **Location:** Germantown, WI
-- 🕒 **Posted:** 2026-12-13
+### [Data Scientist (Masters)](https://www.linkedin.com/jobs/view/4501908565/) — Alignerr
+- 📍 **Location:** Denver, CO
+- 💰 **Salary:** $40.00/hr - $80.00/hr
+- 🕒 **Posted:** 2026-12-14
 
-### [Agentic Software Engineer](https://www.linkedin.com/jobs/view/4500923694/) — Cognizant
+### [Data Scientist (Masters)](https://www.linkedin.com/jobs/view/4501919303/) — Alignerr
+- 📍 **Location:** Miami, FL
+- 💰 **Salary:** $40.00/hr - $80.00/hr
+- 🕒 **Posted:** 2026-12-14
+
+### [Data Scientist (Masters)](https://www.linkedin.com/jobs/view/4501920204/) — Alignerr
+- 📍 **Location:** Sheffield, TX
+- 💰 **Salary:** $40.00/hr - $80.00/hr
+- 🕒 **Posted:** 2026-12-14
+
+### [Sr Machine Learning Engineer](https://www.linkedin.com/jobs/view/4501930134/) — Uber
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-14
+
+### [Sr Machine Learning Engineer](https://www.linkedin.com/jobs/view/4501918777/) — Uber
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-14
+
+### [Principal AI/ML Engineer – Market Access](https://www.linkedin.com/jobs/view/4501927201/) — BioSpace
+- 📍 **Location:** Indianapolis, IN
+- 💰 **Salary:** $69,000 - $165,000
+- 🕒 **Posted:** 2026-12-14
+
+### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4499938590/) — Stealth Startup
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Software Engineer, AI Infrastructure](https://www.linkedin.com/jobs/view/4501931052/) — TikTok USDS Joint Venture
+- 📍 **Location:** San Jose, CA
+- 💰 **Salary:** $128000 - $316800 annually
+- 🕒 **Posted:** 2026-12-14
+
+### [Software Engineer, AI Agents at Blockit (Sequoia-Backed AI Scheduling Agent), San Francisco](https://www.linkedin.com/jobs/view/4500950635/) — Harper
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Full Stack / AI Engineer](https://www.linkedin.com/jobs/view/4499939625/) — Stealth Startup
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Sr Software Engineer - ML Infrastructure](https://www.linkedin.com/jobs/view/4501931053/) — Uber
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Senior AI Operations Engineer](https://www.linkedin.com/jobs/view/4501931056/) — BioSpace
+- 📍 **Location:** North Chicago, IL
+- 🕒 **Posted:** 2026-12-14
+
+### [Software Engineer, Infrastructure (4+ yrs) at Blockit, San Francisco: Sequoia-Backed AI Agent With All-Inbound Growth](https://www.linkedin.com/jobs/view/4500945717/) — Harper
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Fractional Machine Learning Lead (Seizure Detection & Prediction)](https://www.linkedin.com/jobs/view/4499940568/) — Stealth Startup
 - 📍 **Location:** Chicago, IL
-- 💰 **Salary:** $69,000 - $123,000
-- 🕒 **Posted:** 2026-12-13
+- 🕒 **Posted:** 2026-12-14
 
-### [Senior Mission Software Engineer, Air Vehicle Autonomy, GenSWE](https://www.linkedin.com/jobs/view/4501900488/) — Anduril Industries
-- 📍 **Location:** Washington, DC
-- 💰 **Salary:** $191,000—$254,000 USD
-- 🕒 **Posted:** 2026-12-13
+### [Principal Research Scientist I, Biologics CMC Developability Modeling](https://www.linkedin.com/jobs/view/4501916784/) — BioSpace
+- 📍 **Location:** North Chicago, IL
+- 🕒 **Posted:** 2026-12-14
 
-### [Principal AI Digital Architect](https://www.linkedin.com/jobs/view/4498254790/) — Caterpillar Inc.
-- 📍 **Location:** Chicago, IL
-- 💰 **Salary:** $147,760.00 - $240,110.00
-- 🕒 **Posted:** 2026-12-13
+### [Research Scientist - Shoulder Biomechanics - Orthopedic Research](https://www.linkedin.com/jobs/view/4501911480/) — UTHealth Houston
+- 📍 **Location:** Houston, TX
+- 🕒 **Posted:** 2026-12-14
 
-### [Mission Software Engineer, Air Vehicle Autonomy, GenSWE](https://www.linkedin.com/jobs/view/4501913015/) — Anduril Industries
-- 📍 **Location:** Washington, DC
-- 💰 **Salary:** $167,000—$220,000 USD
-- 🕒 **Posted:** 2026-12-13
-
-### [Senior Mission Software Engineer, Air Vehicle Autonomy, C++](https://www.linkedin.com/jobs/view/4501910095/) — Anduril Industries
-- 📍 **Location:** Washington, DC
-- 💰 **Salary:** $167,000—$254,000 USD
-- 🕒 **Posted:** 2026-12-13
-
-### [Robotics Software Engineer, Air Vehicle Autonomy](https://www.linkedin.com/jobs/view/4501908140/) — Anduril Industries
-- 📍 **Location:** Washington, DC
-- 💰 **Salary:** $167,000—$222,000 USD
-- 🕒 **Posted:** 2026-12-13
-
-### [Staff Robotics Software Engineer, Air Vehicle Autonomy](https://www.linkedin.com/jobs/view/4501913012/) — Anduril Industries
-- 📍 **Location:** Washington, DC
-- 💰 **Salary:** $220,000—$292,000 USD
-- 🕒 **Posted:** 2026-12-13
-
-### [Staff Mission Software Engineer, Air Vehicle Autonomy, GenSWE](https://www.linkedin.com/jobs/view/4501905271/) — Anduril Industries
-- 📍 **Location:** Washington, DC
-- 💰 **Salary:** $220,000—$292,000 USD
-- 🕒 **Posted:** 2026-12-13
-
-### [Mission Software Engineer, Air Vehicle Autonomy, C++](https://www.linkedin.com/jobs/view/4501910108/) — Anduril Industries
-- 📍 **Location:** Washington, DC
-- 💰 **Salary:** $167,000—$222,000 USD
-- 🕒 **Posted:** 2026-12-13
-
-### [Assistant Professor in Data Science](https://www.linkedin.com/jobs/view/4501790998/) — California Lutheran University
-- 📍 **Location:** Thousand Oaks, CA
-- 💰 **Salary:** $73,000.00/yr - $82,000.00/yr
-- 🕒 **Posted:** 2026-12-13
+### [Senior Data Scientist](https://www.linkedin.com/jobs/view/4501916782/) — BioSpace
+- 📍 **Location:** Boston, MA
+- 💰 **Salary:** $160,722 to $215,270 per year
+- 🕒 **Posted:** 2026-12-14
