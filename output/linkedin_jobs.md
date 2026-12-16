@@ -539,7 +539,8 @@
 
 ### [Senior AI Engineer](https://www.linkedin.com/jobs/view/4501834410/) — Smart IT Frame LLC
 - 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-15
+- 💰 **Salary:** $275,000 - $350,000 annually
+- 🕒 **Posted:** 2026-12-16
 
 ### [Physical AI Engineer](https://www.linkedin.com/jobs/view/4499161059/) — TD SYNNEX North America
 - 📍 **Location:** Clearwater, FL
