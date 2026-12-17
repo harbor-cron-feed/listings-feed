@@ -1,771 +1,672 @@
 # 🔥 LinkedIn — ML / AI / Data Science Roles
-*Last updated: 2026-12-16 05:08 UTC*
+*Last updated: 2026-12-17 09:45 UTC*
 
-**164 new role(s)** since last run · 173 total in last 4h
+**142 new role(s)** since last run · 143 total in last 4h
 
-### [Staff Machine Learning Engineer, Content Understanding](https://www.linkedin.com/jobs/view/4503008224/) — Pinterest
+### [Lead AI Solutions Architect](https://www.linkedin.com/jobs/view/4502303956/) — Power Integrations
+- 📍 **Location:** San Jose, CA
+- 💰 **Salary:** $180,000.00/yr - $220,000.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [(Senior) Forward Deployed AI Engineer - AI Safety, United States - BCG X](https://www.linkedin.com/jobs/view/4502301736/) — BCG X
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $189,308—$389,753 USD
-- 🕒 **Posted:** 2026-12-16
+- 🕒 **Posted:** 2026-12-17
 
-### [Founding Research Engineer, Synthetic Data and Post-Training](https://www.linkedin.com/jobs/view/4503004491/) — Bretton AI
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-16
+### [Applied Researcher - Applied AI](https://www.linkedin.com/jobs/view/4501631503/) — 1X
+- 📍 **Location:** San Carlos, CA
+- 💰 **Salary:** $250,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-17
 
-### [Research Engineer - Agentic RL & Post Training](https://www.linkedin.com/jobs/view/4501104113/) — HappyRobot
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [Machine Learning Systems Engineer - Training & Inference](https://www.linkedin.com/jobs/view/4500786841/) — HappyRobot
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [Applied Scientist, Amazon Robotics](https://www.linkedin.com/jobs/view/4503004598/) — Amazon
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [ML Research Scientist](https://www.linkedin.com/jobs/view/4492113448/) — xLight Inc.
-- 📍 **Location:** Palo Alto, CA
-- 💰 **Salary:** $135,000.00/yr - $175,000.00/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Senior Data Scientist, Level 5](https://www.linkedin.com/jobs/view/4503016094/) — Snap Inc.
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $190,000-$284,000 annually
-- 🕒 **Posted:** 2026-12-16
-
-### [Senior Data Scientist, Level 5](https://www.linkedin.com/jobs/view/4503012309/) — Snap Inc.
-- 📍 **Location:** Palo Alto, CA
-- 💰 **Salary:** $190,000-$284,000 annually
-- 🕒 **Posted:** 2026-12-16
-
-### [AI Engineer](https://www.linkedin.com/jobs/view/4501106089/) — P-1 AI
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4503421102/) — The ReWork Group
 - 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-16
+- 💰 **Salary:** $250,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-17
 
-### [Senior Data Scientist (Aquatic Science and Fisheries)](https://www.linkedin.com/jobs/view/4496682834/) — ICF
+### [AI Developer (Temp)](https://www.linkedin.com/jobs/view/4503417107/) — Monolithic Power Systems
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Fullstack Applied AI Engineer (Agentic Commerce)](https://www.linkedin.com/jobs/view/4503412308/) — Applied Intelligence Consulting (Singapore)
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $143,756.00 - $244,385.00
-- 🕒 **Posted:** 2026-12-16
+- 🕒 **Posted:** 2026-12-17
 
-### [AI Engineer, Technology Infrastructure](https://www.linkedin.com/jobs/view/4501848819/) — Millennium
+### [Data Scientist, Algorithms - Integrity & Identity](https://www.linkedin.com/jobs/view/4503406417/) — Lyft
+- 📍 **Location:** San Francisco County, CA
+- 💰 **Salary:** $128,000 - $160,000,
+- 🕒 **Posted:** 2026-12-17
+
+### [Large Language Model Architects](https://www.linkedin.com/jobs/view/4502172867/) — Anytutor.ai
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $150.00/hr - $450.00/hr
+- 🕒 **Posted:** 2026-12-17
+
+### [Staff Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4503414020/) — Restaurant365
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $217,200.00/yr - $271,500.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed AI Engineer](https://www.linkedin.com/jobs/view/4503427025/) — Verizon
+- 📍 **Location:** Walnut Creek, CA
+- 💰 **Salary:** $81,000.00 - $155,000.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Robotics Engineer](https://www.linkedin.com/jobs/view/4503406067/) — Instawork
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-16
+- 💰 **Salary:** $180,000 to $240,000 per year
+- 🕒 **Posted:** 2026-12-17
 
-### [Data Scientist, Forward Deployed Engineering](https://www.linkedin.com/jobs/view/4501850709/) — OpenAI
+### [Principal Technology Risk Management - AI](https://www.linkedin.com/jobs/view/4503402109/) — Early Warning
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $347,000.00/yr - $445,000.00/yr
-- 🕒 **Posted:** 2026-12-16
+- 💰 **Salary:** $172,000 - $215,000
+- 🕒 **Posted:** 2026-12-17
 
-### [[2027] Machine Learning Engineer, Early Career](https://www.linkedin.com/jobs/view/4501848893/) — Roblox
+### [Data Scientist Product, Corporate Strategy](https://www.linkedin.com/jobs/view/4501634749/) — Robinhood
+- 📍 **Location:** Menlo Park, CA
+- 💰 **Salary:** $79,269 - $91,159 per year
+- 🕒 **Posted:** 2026-12-17
+
+### [Applied Scientist - Chip Design / Semiconductor](https://www.linkedin.com/jobs/view/4503422659/) — Mistral
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501656010/) — EY
+- 📍 **Location:** San Jose, CA
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501647291/) — EY
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer - AI Products](https://www.linkedin.com/jobs/view/4502317891/) — Premier Global Links LLC
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $200,000.00/yr - $280,000.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Lead HPC & AI Infrastructure Architect](https://www.linkedin.com/jobs/view/4501633860/) — AMD
+- 📍 **Location:** San Jose, CA
+- 💰 **Salary:** $164,000.00/yr - $246,000.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior AI transformation lead (West)](https://www.linkedin.com/jobs/view/4489155413/) — WRITER
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $184,000.00/yr - $259,600.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501646350/) — EY
+- 📍 **Location:** Palo Alto, CA
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501637810/) — EY
 - 📍 **Location:** San Mateo, CA
-- 💰 **Salary:** $153,120—$153,120 USD
-- 🕒 **Posted:** 2026-12-16
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
 
-### [Research Engineer - Speech Models](https://www.linkedin.com/jobs/view/4500791745/) — HappyRobot
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [Data Scientist](https://www.linkedin.com/jobs/view/4501864391/) — Kai
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [Personalization & Engagement Solutions Architect](https://www.linkedin.com/jobs/view/4500793663/) — Unicon, Inc.
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $80.00/hr - $110.00/hr
-- 🕒 **Posted:** 2026-12-16
-
-### [Sr. Solutions Architect, US Cross Industries](https://www.linkedin.com/jobs/view/4502794925/) — Amazon Web Services (AWS)
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [Senior Applied AI Engineer](https://www.linkedin.com/jobs/view/4468843065/) — Castelion
-- 📍 **Location:** Torrance, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [Staff AI Engineer](https://www.linkedin.com/jobs/view/4489293750/) — Coupang
+### [Senior Applied Scientist, Sponsored Products and Brands](https://www.linkedin.com/jobs/view/4503294999/) — Amazon
 - 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-16
+- 🕒 **Posted:** 2026-12-17
 
-### [Senior Applied Scientist, Selling Partner Identification Verification (SPIV) Science](https://www.linkedin.com/jobs/view/4503015164/) — Amazon
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-16
+### [Staff Machine Learning Engineer I](https://www.linkedin.com/jobs/view/4466308463/) — Etsy
+- 📍 **Location:** Brooklyn, NY
+- 🕒 **Posted:** 2026-12-17
 
-### [Software Development Engineer, AI/ML](https://www.linkedin.com/jobs/view/4502793928/) — Audible
-- 📍 **Location:** Newark, NJ
-- 🕒 **Posted:** 2026-12-16
+### [Frontier Engineer – Agentic AI (Google Cloud / Gemini Enterprise)](https://www.linkedin.com/jobs/view/4502324625/) — Cognizant
+- 📍 **Location:** California, United States
+- 💰 **Salary:** $150,000 - $170,000
+- 🕒 **Posted:** 2026-12-17
 
-### [AI/ML Automation Engineer/Developer](https://www.linkedin.com/jobs/view/4501510303/) — Parsons Corporation
-- 📍 **Location:** Baltimore, MD
-- 💰 **Salary:** $125,100.00 - $225,200.00
-- 🕒 **Posted:** 2026-12-16
-
-### [Senior Innovation Consultant (Agentic Solutions)](https://www.linkedin.com/jobs/view/4501849869/) — LSEG
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $115,300 - $192,100
-- 🕒 **Posted:** 2026-12-16
-
-### [Fullstack Agentic AI Lead](https://www.linkedin.com/jobs/view/4503001921/) — Infobahn Softworld Inc
-- 📍 **Location:** New York, United States
-- 🕒 **Posted:** 2026-12-16
-
-### [Data Scientist](https://www.linkedin.com/jobs/view/4502793431/) — Guidehouse
-- 📍 **Location:** San Diego, CA
-- 💰 **Salary:** $98,000.00-$163,000.00
-- 🕒 **Posted:** 2026-12-16
-
-### [Software Engineer GenAI](https://www.linkedin.com/jobs/view/4503004123/) — Hewlett Packard Enterprise
-- 📍 **Location:** Andover, MA
-- 🕒 **Posted:** 2026-12-16
-
-### [Staff ML Engineer, AI Studio](https://www.linkedin.com/jobs/view/4494680572/) — Visa
-- 📍 **Location:** Austin, TX
-- 💰 **Salary:** $143,700.00 to $ 230,200.00 USD per year
-- 🕒 **Posted:** 2026-12-16
-
-### [Applied Scientist II, SP Agentic Intelligence](https://www.linkedin.com/jobs/view/4502791960/) — Amazon
-- 📍 **Location:** Seattle, WA
-- 🕒 **Posted:** 2026-12-16
-
-### [Software Development Engineer, Global Operations, AI](https://www.linkedin.com/jobs/view/4503008252/) — Amazon
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-16
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4501864374/) — Quindar
-- 📍 **Location:** Washington, DC
-- 💰 **Salary:** $155,000.00/yr - $175,000.00/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4501875047/) — Quindar
-- 📍 **Location:** Los Angeles, CA
-- 💰 **Salary:** $155,000.00/yr - $175,000.00/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Senior Infrastructure Engineer, AI & ML, Penguin Random House (Open to Remote)](https://www.linkedin.com/jobs/view/4488020135/) — Penguin Random House
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $185,000-$210,000
-- 🕒 **Posted:** 2026-12-16
-
-### [Senior Data Scientist, Level 5](https://www.linkedin.com/jobs/view/4503000912/) — Snap Inc.
-- 📍 **Location:** Seattle, WA
-- 💰 **Salary:** $190,000-$284,000 annually
-- 🕒 **Posted:** 2026-12-16
-
-### [Senior Data Scientist, Level 5](https://www.linkedin.com/jobs/view/4503005541/) — Snap Inc.
+### [Founding Principal AI Engineer( Co-Founder Track)](https://www.linkedin.com/jobs/view/4502328126/) — KETUPA
 - 📍 **Location:** Bellevue, WA
-- 💰 **Salary:** $190,000-$284,000 annually
-- 🕒 **Posted:** 2026-12-16
+- 🕒 **Posted:** 2026-12-17
 
-### [Computational Research Scientist, Multiphase Flow in Porous Media](https://www.linkedin.com/jobs/view/4501839966/) — Digital Pore Solutions
-- 📍 **Location:** Fort Collins, CO
-- 💰 **Salary:** $100,000 – $135,000 annually
-- 🕒 **Posted:** 2026-12-16
+### [Principal Forward Deployed AI Engineer](https://www.linkedin.com/jobs/view/4503415584/) — Verizon
+- 📍 **Location:** Irving, TX
+- 💰 **Salary:** $120,500.00 - $231,000.00
+- 🕒 **Posted:** 2026-12-17
 
-### [Data Scientist](https://www.linkedin.com/jobs/view/4502784799/) — Guidehouse
-- 📍 **Location:** Norfolk, VA
-- 💰 **Salary:** $98,000.00-$163,000.00
-- 🕒 **Posted:** 2026-12-16
+### [Senior Applied Scientist, Delivery Experience, DEX Science](https://www.linkedin.com/jobs/view/4503412057/) — Amazon
+- 📍 **Location:** Bellevue, WA
+- 🕒 **Posted:** 2026-12-17
 
-### [Data Scientist](https://www.linkedin.com/jobs/view/4502792429/) — Guidehouse
-- 📍 **Location:** Philadelphia, PA
-- 💰 **Salary:** $98,000.00-$163,000.00
-- 🕒 **Posted:** 2026-12-16
+### [AI / ML Engineer](https://www.linkedin.com/jobs/view/4454293176/) — JSR Tech Consulting
+- 📍 **Location:** California, United States
+- 🕒 **Posted:** 2026-12-17
 
-### [Data Scientist - Child Welfare Analytics](https://www.linkedin.com/jobs/view/4501866127/) — ICF
-- 📍 **Location:** Fairfax, VA
-- 💰 **Salary:** $108,476.00 - $184,409.00
-- 🕒 **Posted:** 2026-12-16
-
-### [Data Scientist (3-5 years experience) - Marketing Analytics](https://www.linkedin.com/jobs/view/4503009129/) — DataLab USA
-- 📍 **Location:** Westminster, CO
-- 💰 **Salary:** $85,000.00/yr - $125,000.00/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Data Scientist](https://www.linkedin.com/jobs/view/4491493797/) — AstroForge
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $140,000.00/yr - $220,000.00/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [RESEARCH SCIENTIST STAFF JC-542952](https://www.linkedin.com/jobs/view/4501850837/) — California Department of Public Health
-- 📍 **Location:** Sacramento, CA
-- 💰 **Salary:** $8,577.00/mo - $11,318.00/mo
-- 🕒 **Posted:** 2026-12-16
-
-### [Senior Data Scientist, Level 5](https://www.linkedin.com/jobs/view/4503015174/) — Snap Inc.
+### [Sr. Forward Deployed Engineer (Financial Services)](https://www.linkedin.com/jobs/view/4501645249/) — Databricks
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $190,000-$284,000 annually
-- 🕒 **Posted:** 2026-12-16
+- 💰 **Salary:** $182,000—$250,208 USD
+- 🕒 **Posted:** 2026-12-17
 
-### [Senior Data Scientist, Level 5](https://www.linkedin.com/jobs/view/4503002844/) — Snap Inc.
-- 📍 **Location:** Los Angeles, CA
-- 💰 **Salary:** $190,000-$284,000 annually
-- 🕒 **Posted:** 2026-12-16
+### [Lead Data Scientist](https://www.linkedin.com/jobs/view/4501635902/) — Capgemini
+- 📍 **Location:** Burlington, NY
+- 🕒 **Posted:** 2026-12-17
 
-### [Data & Solutions Architect](https://www.linkedin.com/jobs/view/4501106058/) — Koch
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-16
-
-### [Data & Solutions Architect](https://www.linkedin.com/jobs/view/4500792664/) — Koch
-- 📍 **Location:** Plano, TX
-- 🕒 **Posted:** 2026-12-16
-
-### [Lead of AI Architecture & Engineering](https://www.linkedin.com/jobs/view/4502796493/) — Alvarez & Marsal
-- 📍 **Location:** Tampa, FL
-- 💰 **Salary:** $275,000 - $350,000 annually
-- 🕒 **Posted:** 2026-12-16
-
-### [Lead of AI Architecture & Engineering](https://www.linkedin.com/jobs/view/4502788814/) — Alvarez & Marsal
-- 📍 **Location:** Chicago, IL
-- 💰 **Salary:** $275,000 - $350,000 annually
-- 🕒 **Posted:** 2026-12-16
-
-### [AI Engineer](https://www.linkedin.com/jobs/view/4500797327/) — CTS Corporation
-- 📍 **Location:** Lisle, IL
-- 🕒 **Posted:** 2026-12-16
-
-### [Staff Machine Learning Engineer, Ads](https://www.linkedin.com/jobs/view/4502794219/) — Reddit, Inc.
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $230,000—$322,000 USD
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Computer Vision Engineer (Localization)](https://www.linkedin.com/jobs/view/4409459501/) — Niantic Spatial, Inc.
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-15
-
-### [Forward Deployed Engineer, ML Infrastructure & Inference](https://www.linkedin.com/jobs/view/4502776740/) — Black Forest Labs
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Data Scientist II](https://www.linkedin.com/jobs/view/4502797344/) — Shipt
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $114,500-$200,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Data Scientist](https://www.linkedin.com/jobs/view/4502782168/) — Method
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $175,000-$225,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Staff Engineer, AI Applications](https://www.linkedin.com/jobs/view/4501856338/) — Ayar Labs
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $160,000 to $200,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Sr. Associate, Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4501857097/) — KPMG US
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $107635 - $217810 K
-- 🕒 **Posted:** 2026-12-15
-
-### [Machine Learning Engineer - Trust and Safety](https://www.linkedin.com/jobs/view/4502783151/) — Black Forest Labs
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $200,000–$300,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Research Engineer, AI Safety & Evaluations](https://www.linkedin.com/jobs/view/4502787648/) — TTN Talent
-- 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $200,000.00/yr - $300,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4502782213/) — Graspium
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-15
-
-### [Machine Learning Engineer 5](https://www.linkedin.com/jobs/view/4501842096/) — Protingent
-- 📍 **Location:** Santa Clara, CA
-- 💰 **Salary:** $130-$140
-- 🕒 **Posted:** 2026-12-15
-
-### [Staff Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4502780834/) — Afresh
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $168,912-$253,368
-- 🕒 **Posted:** 2026-12-15
-
-### [Founding Engineer, AI Platform](https://www.linkedin.com/jobs/view/4501854357/) — Clera-HQ
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $130K-$170K
-- 🕒 **Posted:** 2026-12-15
-
-### [Staff Tech Lead, ML Data Infrastructure and Inference Platform](https://www.linkedin.com/jobs/view/4469616388/) — Waymo
-- 📍 **Location:** Mountain View, CA
-- 💰 **Salary:** $251,000—$310,000 USD
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Engineer (Forward Deployed)](https://www.linkedin.com/jobs/view/4501100253/) — scalr
-- 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $200,000.00/yr - $260,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [Research Engineer, Data](https://www.linkedin.com/jobs/view/4458053105/) — Distyl
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $150K – $250K
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Researcher for Mobility](https://www.linkedin.com/jobs/view/4501839364/) — TekWissen ®
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Researcher, Post-training](https://www.linkedin.com/jobs/view/4502782599/) — Raydar
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $200,000.00/yr - $450,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [Applied AI Researcher, Post-Training](https://www.linkedin.com/jobs/view/4315267558/) — Distyl
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $150K – $250K
-- 🕒 **Posted:** 2026-12-15
-
-### [Applied AI Researcher , Neuro-Behavioral Systems](https://www.linkedin.com/jobs/view/4501851593/) — GenAIx
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-15
-
-### [Founding Engineer, AI Platform](https://www.linkedin.com/jobs/view/4502780612/) — Graspium
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $130K-$170K
-- 🕒 **Posted:** 2026-12-15
-
-### [Member of Technical Staff - Research Engineer](https://www.linkedin.com/jobs/view/4502778584/) — Black Forest Labs
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $275,000–$345,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Enterprise AI Architect](https://www.linkedin.com/jobs/view/4465926523/) — Distyl
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $200,000 - $275,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Solutions Architect](https://www.linkedin.com/jobs/view/4501846224/) — ITC Infotech
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $112,000.00/yr - $128,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior AI/ML Engineer](https://www.linkedin.com/jobs/view/4502787721/) — Optum
-- 📍 **Location:** Minnetonka, MN
-- 💰 **Salary:** $120,100 - $214,500 annually
-- 🕒 **Posted:** 2026-12-15
-
-### [Sr. Machine Learning Engineer II - Mapping](https://www.linkedin.com/jobs/view/4502773934/) — May Mobility
-- 📍 **Location:** Ann Arbor, MI
-- 💰 **Salary:** $180,000—$230,000 USD
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Machine Learning Software Engineer](https://www.linkedin.com/jobs/view/4502792043/) — SAIC
-- 📍 **Location:** Virginia, United States
-- 💰 **Salary:** $180,001 - $220,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior / Staff Machine Learning Engineer (AI Platform Lead)](https://www.linkedin.com/jobs/view/4502791027/) — HIVE
-- 📍 **Location:** Austin, TX
-- 🕒 **Posted:** 2026-12-15
-
-### [Staff Machine Learning Engineer, Ads](https://www.linkedin.com/jobs/view/4502788419/) — Reddit, Inc.
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $230,000—$322,000 USD
-- 🕒 **Posted:** 2026-12-15
-
-### [W2 Only :: Senior AI/ML Engineer :: Remote](https://www.linkedin.com/jobs/view/4502769100/) — KPG99 INC
-- 📍 **Location:** New York, United States
-- 🕒 **Posted:** 2026-12-15
-
-### [Machine Learning Engineer Sr.](https://www.linkedin.com/jobs/view/4502764353/) — University of Vermont
-- 📍 **Location:** Burlington, VT
-- 💰 **Salary:** $75,000 to $100,000
-- 🕒 **Posted:** 2026-12-15
-
-### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4502786111/) — Booz Allen Hamilton
-- 📍 **Location:** Arlington, VA
-- 💰 **Salary:** $55,200.00 to $126,000.00
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Staff Engineer - AI Engineering](https://www.linkedin.com/jobs/view/4501854362/) — GE Vernova
-- 📍 **Location:** Niskayuna, NY
-- 🕒 **Posted:** 2026-12-15
-
-### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4502784396/) — K&K Global Talent Solutions INC.
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Data Scientist II](https://www.linkedin.com/jobs/view/4502781918/) — Shipt
-- 📍 **Location:** Birmingham, AL
-- 💰 **Salary:** $114,500-$200,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Software Engineer - (Java/Software Development/AI)](https://www.linkedin.com/jobs/view/4501843092/) — GEICO
-- 📍 **Location:** Bethesda, MD
-- 💰 **Salary:** $105,000.00/yr - $215,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Data Scientist II](https://www.linkedin.com/jobs/view/4502792480/) — Shipt
-- 📍 **Location:** Minneapolis, MN
-- 💰 **Salary:** $114,500-$200,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Full Stack AI Platform Engineer - AI Accelerator](https://www.linkedin.com/jobs/view/4502795054/) — RTX
-- 📍 **Location:** East Hartford, CT
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior AI Platform & Applications Engineer](https://www.linkedin.com/jobs/view/4471549705/) — General Dynamics Mission Systems
-- 📍 **Location:** Chantilly, VA
-- 🕒 **Posted:** 2026-12-15
-
-### [Staff Engineer- Java Platform & Applied AI](https://www.linkedin.com/jobs/view/4501839290/) — GEICO
-- 📍 **Location:** Bethesda, MD
-- 💰 **Salary:** $115,000.00/yr - $230,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Specialist - Data Science](https://www.linkedin.com/jobs/view/4487989634/) — Ally
-- 📍 **Location:** Detroit, MI
-- 💰 **Salary:** $85,000.00 - $150,000.00
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Data Scientist](https://www.linkedin.com/jobs/view/4502777651/) — Method
-- 📍 **Location:** Austin, TX
-- 💰 **Salary:** $175,000-$225,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Generative AI Engineer – Python, AWS Bedrock & Agentic AI](https://www.linkedin.com/jobs/view/4501547290/) — Delta Computer Consulting
-- 📍 **Location:** Los Angeles Metropolitan Area
-- 💰 **Salary:** $59.00/hr - $66.00/hr
-- 🕒 **Posted:** 2026-12-15
-
-### [Lead AI Engineer, Invest](https://www.linkedin.com/jobs/view/4501826943/) — Ally
-- 📍 **Location:** Charlotte, NC
-- 💰 **Salary:** $110,000.00 - $180,000.00
-- 🕒 **Posted:** 2026-12-15
-
-### [Principal Engineer - AI Engineering](https://www.linkedin.com/jobs/view/4501860144/) — GE Vernova
-- 📍 **Location:** Cambridge, MA
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Data Scientist](https://www.linkedin.com/jobs/view/4502771769/) — Method
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $175,000-$225,000
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Engineer (REMOTE)](https://www.linkedin.com/jobs/view/4501825937/) — Koniag Government Services
-- 📍 **Location:** Fort Lee, VA
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior AI Engineer](https://www.linkedin.com/jobs/view/4501837623/) — Yochana
-- 📍 **Location:** Tampa, FL
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Full Stack Engineer, AI Products](https://www.linkedin.com/jobs/view/4495729898/) — Baker Tilly US
-- 📍 **Location:** Chicago, IL
-- 💰 **Salary:** $225,000 – $280,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Staff+ Software Engineer, Applied AI](https://www.linkedin.com/jobs/view/4500440013/) — Ruxlo
-- 📍 **Location:** Manasquan, NJ
-- 🕒 **Posted:** 2026-12-15
-
-### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4502782772/) — Optum
-- 📍 **Location:** Minnetonka, MN
-- 💰 **Salary:** $98,500 to $176,000 annually
-- 🕒 **Posted:** 2026-12-15
-
-### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4501839724/) — Envision Technology Solutions
-- 📍 **Location:** Detroit, MI
-- 🕒 **Posted:** 2026-12-15
-
-### [Lead Generative AI Engineer – AWS Bedrock, Agentic AI & Python](https://www.linkedin.com/jobs/view/4501536776/) — Delta Computer Consulting
-- 📍 **Location:** Los Angeles Metropolitan Area
-- 💰 **Salary:** $81.00/hr - $88.00/hr
-- 🕒 **Posted:** 2026-12-15
-
-### [Artificial Intelligence Engineer](https://www.linkedin.com/jobs/view/4502761284/) — AMroute LLC
-- 📍 **Location:** Cincinnati, OH
-- 💰 **Salary:** $50.00/hr - $60.00/hr
-- 🕒 **Posted:** 2026-12-15
-
-### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4501829693/) — Veridian Tech Solutions, Inc.
-- 📍 **Location:** Atlanta, GA
-- 💰 **Salary:** $140,000.00/yr - $150,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Software Engineer - AI Acceleration](https://www.linkedin.com/jobs/view/4500777978/) — Procter & Gamble
-- 📍 **Location:** Cincinnati, OH
-- 💰 **Salary:** $132,200.00 - $165,300.00
-- 🕒 **Posted:** 2026-12-15
-
-### [Data Scientist III](https://www.linkedin.com/jobs/view/4502792179/) — Centene Corporation
-- 📍 **Location:** Florida, United States
-- 💰 **Salary:** $107,700.00 - $199,300.00 per year
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Application Developer](https://www.linkedin.com/jobs/view/4500781950/) — MANTECH
-- 📍 **Location:** Chantilly, VA
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Engineer, Applied AI](https://www.linkedin.com/jobs/view/4500778717/) — Regal Rexnord
-- 📍 **Location:** Grafton, WI
-- 🕒 **Posted:** 2026-12-15
-
-### [Data Scientist III](https://www.linkedin.com/jobs/view/4502786492/) — Centene Corporation
-- 📍 **Location:** North Carolina, United States
-- 💰 **Salary:** $107,700.00 - $199,300.00 per year
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior AI Architect](https://www.linkedin.com/jobs/view/4500775740/) — Anagh Technologies Inc
-- 📍 **Location:** Malvern, PA
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Engineer I, II, III, Senior](https://www.linkedin.com/jobs/view/4500789591/) — Global Credit Union
-- 📍 **Location:** Renton, WA
-- 💰 **Salary:** $100,331 - $172,572 annually
-- 🕒 **Posted:** 2026-12-15
-
-### [AI/ML Developer](https://www.linkedin.com/jobs/view/4502749917/) — SIMARN Solutions
-- 📍 **Location:** Minneapolis, MN
-- 💰 **Salary:** $40.00/hr - $45.00/hr
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Engineer](https://www.linkedin.com/jobs/view/4501824413/) — MONTICELLOAM, LLC
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $95,000-$140,000/year
-- 🕒 **Posted:** 2026-12-15
-
-### [AI/ML Engineer, AI Rapid Development](https://www.linkedin.com/jobs/view/4501838514/) — Universal Orlando Resort
-- 📍 **Location:** Orlando, FL
-- 🕒 **Posted:** 2026-12-15
-
-### [Machine Learning Engineer (Chicago)](https://www.linkedin.com/jobs/view/4501853267/) — Fitch Group, Inc.
-- 📍 **Location:** Chicago, IL
-- 🕒 **Posted:** 2026-12-15
-
-### [Healthcare AI Engineer - AIT](https://www.linkedin.com/jobs/view/4502799360/) — Boston Children's Hospital
-- 📍 **Location:** Boston, MA
-- 💰 **Salary:** $93,537.60/yr - $149,656.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior AI Engineer](https://www.linkedin.com/jobs/view/4501834410/) — Smart IT Frame LLC
-- 📍 **Location:** Atlanta, GA
-- 💰 **Salary:** $275,000 - $350,000 annually
-- 🕒 **Posted:** 2026-12-16
-
-### [Physical AI Engineer](https://www.linkedin.com/jobs/view/4499161059/) — TD SYNNEX North America
-- 📍 **Location:** Clearwater, FL
-- 🕒 **Posted:** 2026-12-15
-
-### [GenAI Engineer](https://www.linkedin.com/jobs/view/4500795307/) — Infosys
-- 📍 **Location:** Houston, TX
-- 🕒 **Posted:** 2026-12-15
-
-### [Data Scientist](https://www.linkedin.com/jobs/view/4502771746/) — HERE Technologies
-- 📍 **Location:** Chicago, IL
-- 💰 **Salary:** $110,000 to $125,000 per year
-- 🕒 **Posted:** 2026-12-15
-
-### [Data Scientist](https://www.linkedin.com/jobs/view/4501852265/) — Cognizant
-- 📍 **Location:** Warrensville Heights, OH
-- 💰 **Salary:** $150,000 - $175,000
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Software Engineer - Agentic AI & AWS GovCloud](https://www.linkedin.com/jobs/view/4502765139/) — Credence
-- 📍 **Location:** McLean, VA
-- 💰 **Salary:** $120,000 - $150,000 annually
-- 🕒 **Posted:** 2026-12-15
-
-### [Research Engineer, Post-Training](https://www.linkedin.com/jobs/view/4458055063/) — Distyl
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $150K – $250K
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Engineer](https://www.linkedin.com/jobs/view/4427879619/) — Distyl
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $180K – $325K
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Engineer](https://www.linkedin.com/jobs/view/4500792642/) — scalr
-- 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $200,000.00/yr - $350,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [Associate Staff - AI/ML Researcher](https://www.linkedin.com/jobs/view/4494694847/) — MIT Lincoln Laboratory
-- 📍 **Location:** Lexington, MA
-- 💰 **Salary:** $114,000 - $148,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Data Scientist, AI Enablement](https://www.linkedin.com/jobs/view/4492991057/) — Bloomberg Industry Group
-- 📍 **Location:** Arlington, VA
-- 💰 **Salary:** $150,000.00-$180,000.00
-- 🕒 **Posted:** 2026-12-15
-
-### [Gen AI Developer](https://www.linkedin.com/jobs/view/4500779578/) — Synechron
-- 📍 **Location:** Alpharetta, GA
-- 💰 **Salary:** $75,000.00/yr - $85,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Agent Engineer](https://www.linkedin.com/jobs/view/4502760275/) — Noxx
-- 📍 **Location:** New York, United States
-- 💰 **Salary:** $125K-$150K
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Principal Software Engineer - Agentic AI Development-IT](https://www.linkedin.com/jobs/view/4500109897/) — Dell Technologies
-- 📍 **Location:** Round Rock, TX
-- 💰 **Salary:** $147,200.00/yr - $202,400.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [Data Scientist](https://www.linkedin.com/jobs/view/4502781594/) — Univar Solutions
-- 📍 **Location:** Downers Grove, IL
-- 💰 **Salary:** $112,500 - $140,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Sr Applied Data Scientist - Search and Browse (LLMs, NLP, applied ML)](https://www.linkedin.com/jobs/view/4501828557/) — Target
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $118,000.00/yr - $211,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Engineer](https://www.linkedin.com/jobs/view/4502765152/) — Noxx
-- 📍 **Location:** New York, United States
-- 💰 **Salary:** $100K-$120K
-- 🕒 **Posted:** 2026-12-15
-
-### [Staff Engineer - AI Engineering](https://www.linkedin.com/jobs/view/4501846717/) — GE Vernova
-- 📍 **Location:** Cambridge, MA
-- 🕒 **Posted:** 2026-12-15
-
-### [Forward Deployed Engineer Lead/ Architect](https://www.linkedin.com/jobs/view/4502775740/) — Amtex Systems Inc
-- 📍 **Location:** Minneapolis, MN
-- 🕒 **Posted:** 2026-12-15
-
-### [Solutions Architect - Department of War (DoW)](https://www.linkedin.com/jobs/view/4500791300/) — Twenty
-- 📍 **Location:** Arlington, VA
-- 💰 **Salary:** $141,000.00/yr - $307,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [Software Engineer - AI Team (NYC-based)](https://www.linkedin.com/jobs/view/4502786755/) — Bowery Valuation
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-15
-
-### [Solutions Architect - Intelligence Community](https://www.linkedin.com/jobs/view/4500794055/) — Twenty
-- 📍 **Location:** Virginia, United States
-- 💰 **Salary:** $141,000.00/yr - $307,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Solution Architect](https://www.linkedin.com/jobs/view/4501839732/) — Envision Technology Solutions
-- 📍 **Location:** Detroit, MI
-- 🕒 **Posted:** 2026-12-15
-
-### [Gen AI Developer](https://www.linkedin.com/jobs/view/4497978671/) — BeaconFire Inc.
-- 📍 **Location:** New York, United States
-- 💰 **Salary:** $62,000.00/yr - $80,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Solution Architect](https://www.linkedin.com/jobs/view/4501825927/) — IMCS Group
-- 📍 **Location:** New Jersey, United States
-- 🕒 **Posted:** 2026-12-15
-
-### [Principal AI Platform Engineer](https://www.linkedin.com/jobs/view/4502782752/) — Bose Corporation
-- 📍 **Location:** Framingham, MA
-- 💰 **Salary:** $216,000-$297,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Principal AI Platform Engineer](https://www.linkedin.com/jobs/view/4502792274/) — Bose Corporation
-- 📍 **Location:** Massachusetts, United States
-- 💰 **Salary:** $216,000-$297,000
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Architect](https://www.linkedin.com/jobs/view/4502780819/) — Eli Lilly and Company
-- 📍 **Location:** Indianapolis, IN
-- 💰 **Salary:** $129,000 - $231,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Data Scientist (Open Level)](https://www.linkedin.com/jobs/view/4502719721/) — Formation Bio
-- 📍 **Location:** Boston, MA
-- 💰 **Salary:** $161,500 - $267,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Research Scientist - Artificial Intelligence](https://www.linkedin.com/jobs/view/4501848703/) — GE Vernova
-- 📍 **Location:** Niskayuna, NY
-- 🕒 **Posted:** 2026-12-15
-
-### [Data Scientist III](https://www.linkedin.com/jobs/view/4502786491/) — Centene Corporation
-- 📍 **Location:** Missouri, United States
-- 💰 **Salary:** $107,700.00 - $199,300.00 per year
-- 🕒 **Posted:** 2026-12-15
-
-### [Associate Data Scientist](https://www.linkedin.com/jobs/view/4502767912/) — Labcorp
-- 📍 **Location:** Lansing, MI
-- 💰 **Salary:** $90,000-$120,000
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Data Scientist - Lymphoma Myeloma](https://www.linkedin.com/jobs/view/4502776577/) — UT MD Anderson
-- 📍 **Location:** Houston, TX
-- 🕒 **Posted:** 2026-12-15
-
-### [Data Scientist, Mid](https://www.linkedin.com/jobs/view/4502768878/) — Booz Allen Hamilton
-- 📍 **Location:** Springfield, VA
-- 💰 **Salary:** $77,600.00 to $176,000.00
-- 🕒 **Posted:** 2026-12-15
-
-### [Associate Data Scientist](https://www.linkedin.com/jobs/view/4502782215/) — Labcorp
+### [Senior Applied Research Engineer II– Computational Ophthalmic Modeling](https://www.linkedin.com/jobs/view/4503420170/) — Jobverse.io
 - 📍 **Location:** Burlington, NC
-- 💰 **Salary:** $90,000-$120,000
-- 🕒 **Posted:** 2026-12-15
+- 🕒 **Posted:** 2026-12-17
 
-### [Sr. Data Scientist , Amazon Leo Networking Software](https://www.linkedin.com/jobs/view/4500788530/) — Amazon Science
-- 📍 **Location:** Redmond, WA
-- 🕒 **Posted:** 2026-12-15
+### [Sr Forward Deployed Engineer, Forward Deployment Engineering](https://www.linkedin.com/jobs/view/4503298776/) — Amazon Web Services (AWS)
+- 📍 **Location:** Herndon, VA
+- 🕒 **Posted:** 2026-12-17
 
-### [Research Specialist in Healthcare Data Science and AI](https://www.linkedin.com/jobs/view/4502760964/) — Brigham and Women's Hospital
-- 📍 **Location:** Boston, MA
-- 💰 **Salary:** $63,252.80 - $102,596.00/Annual
-- 🕒 **Posted:** 2026-12-15
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501651186/) — EY
+- 📍 **Location:** Huntsville, AL
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
 
-### [People Data Scientist](https://www.linkedin.com/jobs/view/4502727734/) — Workhuman
-- 📍 **Location:** Springfield, IL
-- 💰 **Salary:** $105,000.00/yr - $130,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [Research Engineer – Grid Operations](https://www.linkedin.com/jobs/view/4501855349/) — AbilityLinks
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501647289/) — EY
 - 📍 **Location:** Birmingham, AL
-- 🕒 **Posted:** 2026-12-15
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
 
-### [People Data Scientist](https://www.linkedin.com/jobs/view/4502730719/) — Workhuman
-- 📍 **Location:** Austin, TX
-- 💰 **Salary:** $105,000.00/yr - $130,000.00/yr
-- 🕒 **Posted:** 2026-12-15
-
-### [Sr Data Scientist](https://www.linkedin.com/jobs/view/4502776980/) — PayPal
-- 📍 **Location:** Chicago, IL
-- 💰 **Salary:** $130,500.00 - $193,600.00 Annually
-- 🕒 **Posted:** 2026-12-15
-
-### [Sr Research Scientist R&D US CMG Reeses](https://www.linkedin.com/jobs/view/4501839513/) — The Hershey Company
-- 📍 **Location:** Hershey, PA
-- 💰 **Salary:** $95,280 to $119,100 per year
-- 🕒 **Posted:** 2026-12-15
-
-### [Generative AI Solutions Architect](https://www.linkedin.com/jobs/view/4501851306/) — Cognizant
-- 📍 **Location:** Atlanta, GA
-- 💰 **Salary:** $103,821 to $187,500
-- 🕒 **Posted:** 2026-12-15
-
-### [Lead Architect , AI Solutions Architecture - Claim](https://www.linkedin.com/jobs/view/4501846592/) — Travelers
-- 📍 **Location:** Hartford, CT
-- 💰 **Salary:** $173,700.00 - $286,600.00
-- 🕒 **Posted:** 2026-12-15
-
-### [Managing Consultant - AI & Data](https://www.linkedin.com/jobs/view/4502785628/) — Guidehouse
-- 📍 **Location:** Arlington, VA
-- 💰 **Salary:** $130,000.00-$216,000.00
-- 🕒 **Posted:** 2026-12-15
-
-### [Enterprise AI Architect](https://www.linkedin.com/jobs/view/4501845844/) — ServiceLink
-- 📍 **Location:** Plano, TX
-- 🕒 **Posted:** 2026-12-15
-
-### [Solution Architect-Data Platforms](https://www.linkedin.com/jobs/view/4500789566/) — IBM
+### [Principal Data Scientist, Credit Risk and ML](https://www.linkedin.com/jobs/view/4503409980/) — SoLo Funds
 - 📍 **Location:** Los Angeles, CA
-- 💰 **Salary:** $117,000.00/yr - $219,000.00/yr
-- 🕒 **Posted:** 2026-12-15
+- 💰 **Salary:** $200,000.00/yr - $225,000.00/yr
+- 🕒 **Posted:** 2026-12-17
 
-### [Solution Architect-Data Platforms](https://www.linkedin.com/jobs/view/4500791556/) — IBM
-- 📍 **Location:** Irvine, CA
-- 💰 **Salary:** $117,000.00/yr - $219,000.00/yr
-- 🕒 **Posted:** 2026-12-15
+### [Principal Data Scientist, Credit Risk and ML](https://www.linkedin.com/jobs/view/4503432071/) — SoLo Funds
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $200,000.00/yr - $225,000.00/yr
+- 🕒 **Posted:** 2026-12-17
 
-### [AI Engineer or Automation Engineer (no 3rd parties) #1020054](https://www.linkedin.com/jobs/view/4499395827/) — Dexian
-- 📍 **Location:** New Century, KS
-- 💰 **Salary:** $120,000.00/yr - $130,000.00/yr
-- 🕒 **Posted:** 2026-12-15
+### [Staff Software Engineer, Multi-Agent](https://www.linkedin.com/jobs/view/4501635430/) — VibeIQ
+- 📍 **Location:** Boston, MA
+- 💰 **Salary:** $180,000.00/yr - $220,000.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Solutions Engineer](https://www.linkedin.com/jobs/view/4502317582/) — Tactica Solutions, LLC
+- 📍 **Location:** Huntsville, AL
+- 💰 **Salary:** USD $130,000.00 - USD $150,000.00 /Yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Computer Vision Engineer](https://www.linkedin.com/jobs/view/4503405723/) — The Cypress Group
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $250,000.00/yr - $350,000.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4498249366/) — MeeBoss
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Scientist](https://www.linkedin.com/jobs/view/4501634695/) — Asurion
+- 📍 **Location:** Nashville, TN
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed AI Engineer](https://www.linkedin.com/jobs/view/4503421423/) — Verizon
+- 📍 **Location:** Irving, TX
+- 💰 **Salary:** $81,000.00 - $155,000.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer (FDE), AWS Forward Deployed Engineering, US Government](https://www.linkedin.com/jobs/view/4503408299/) — Amazon Web Services (AWS)
+- 📍 **Location:** Jessup, MD
+- 🕒 **Posted:** 2026-12-17
+
+### [Lead Engineer, Agentic AI Engineering](https://www.linkedin.com/jobs/view/4503286082/) — Live Nation Entertainment
+- 📍 **Location:** Beverly Hills, CA
+- 💰 **Salary:** $176,000.00 USD - $220,000.00 USD
+- 🕒 **Posted:** 2026-12-17
+
+### [Applied Scientist - Chip Design / Semiconductor](https://www.linkedin.com/jobs/view/4503414856/) — Mistral
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Research Engineer, AI Risk Modeling](https://www.linkedin.com/jobs/view/4503420169/) — Jobverse.io
+- 📍 **Location:** Washington, UT
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer — Agentic Coding](https://www.linkedin.com/jobs/view/4503427063/) — Alignerr
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $80.00/hr - $120.00/hr
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Scientist](https://www.linkedin.com/jobs/view/4502321338/) — GeoYeti, a division of Bcore
+- 📍 **Location:** Reston, VA
+- 💰 **Salary:** $160,000 - $190,000
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer](https://www.linkedin.com/jobs/view/4501617768/) — Pharmaron
+- 📍 **Location:** Somerset, NJ
+- 💰 **Salary:** $65,000 - $73,500/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Software Engineer (Agentic AI & LLMs)](https://www.linkedin.com/jobs/view/4501645431/) — UST
+- 📍 **Location:** Atlanta, GA
+- 💰 **Salary:** $68,000-$102,000
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Solutions Architect (Search and AI Specialist)](https://www.linkedin.com/jobs/view/4503261048/) — MongoDB
+- 📍 **Location:** California, United States
+- 💰 **Salary:** $104,000—$204,000 USD
+- 🕒 **Posted:** 2026-12-17
+
+### [Solution Architect](https://www.linkedin.com/jobs/view/4502314829/) — Banner Health
+- 📍 **Location:** Arizona, United States
+- 💰 **Salary:** $51.13 - $85.21
+- 🕒 **Posted:** 2026-12-17
+
+### [Research Scientist, Robot Dynamics & Simulation](https://www.linkedin.com/jobs/view/4496756536/) — Toyota Research Institute
+- 📍 **Location:** Cambridge, MA
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Scientist- Senior Associate](https://www.linkedin.com/jobs/view/4502340057/) — KPMG US
+- 📍 **Location:** Orlando, FL
+- 🕒 **Posted:** 2026-12-17
+
+### [Staff Engineer-Software (AI/ML)](https://www.linkedin.com/jobs/view/4502326664/) — EchoStar Corporation
+- 📍 **Location:** Englewood, CO
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Scientist- Senior Associate](https://www.linkedin.com/jobs/view/4502319917/) — KPMG US
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Principal Forward Deployed AI Engineer](https://www.linkedin.com/jobs/view/4503412675/) — Verizon
+- 📍 **Location:** Alpharetta, GA
+- 💰 **Salary:** $120,500.00 - $231,000.00
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer (interest in physical infrastructure)](https://www.linkedin.com/jobs/view/4502325113/) — Torus
+- 📍 **Location:** Houston, TX
+- 💰 **Salary:** $150,000.00/yr - $250,000.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Applied Scientist - Delivery Experience, DEX Science](https://www.linkedin.com/jobs/view/4503412217/) — Amazon
+- 📍 **Location:** Bellevue, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Agentic AI Engineer](https://www.linkedin.com/jobs/view/4502339031/) — EchoStar Corporation
+- 📍 **Location:** Englewood, CO
+- 🕒 **Posted:** 2026-12-17
+
+### [Applied Research Scientist, Manufacturing](https://www.linkedin.com/jobs/view/4502342051/) — Lumafield
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $210,000.00/yr - $230,000.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer, AI Enablement - .NET, Angular](https://www.linkedin.com/jobs/view/4503243394/) — M&T Bank
+- 📍 **Location:** Buffalo, NY
+- 💰 **Salary:** $97,100.00 - $161,800.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Software Engineer, Applied ML Modeling, Google Store/Google Fi](https://www.linkedin.com/jobs/view/4502333363/) — Google
+- 📍 **Location:** Mountain View, CA
+- 💰 **Salary:** $174000 - $252000
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501654046/) — EY
+- 📍 **Location:** Chattanooga, TN
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed AI Engineer](https://www.linkedin.com/jobs/view/4503412680/) — Verizon
+- 📍 **Location:** Alpharetta, GA
+- 💰 **Salary:** $81,000.00 - $155,000.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Space Systems Principal/Sr Principal AI Engineer Software](https://www.linkedin.com/jobs/view/4503434412/) — Northrop Grumman
+- 📍 **Location:** Linthicum Heights, MD
+- 💰 **Salary:** $136,000.00 - $204,000.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Sr/ Principal AI Software Engineer](https://www.linkedin.com/jobs/view/4503446077/) — Northrop Grumman
+- 📍 **Location:** Colorado Springs, CO
+- 💰 **Salary:** $142,500.00 - $214,000.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Scientist- Senior Associate](https://www.linkedin.com/jobs/view/4502330414/) — KPMG US
+- 📍 **Location:** Montvale, NJ
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501650190/) — EY
+- 📍 **Location:** Louisville, KY
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Staff, Software Engineer, AI Platform](https://www.linkedin.com/jobs/view/4503406992/) — ServiceNow
+- 📍 **Location:** West Palm Beach, FL
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior MLOps Engineer - Artificial Intelligence (up to $290k)](https://www.linkedin.com/jobs/view/4503446002/) — Dex
+- 📍 **Location:** New York, United States
+- 🕒 **Posted:** 2026-12-17
+
+### [Staff Engineer, Mobile AI Platform](https://www.linkedin.com/jobs/view/4503417589/) — ServiceNow
+- 📍 **Location:** West Palm Beach, FL
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Engineer](https://www.linkedin.com/jobs/view/4497843977/) — Amphenol Communications Solutions
+- 📍 **Location:** Nashua, NH
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Architect , AI Solutions Architecture - ETS](https://www.linkedin.com/jobs/view/4502342065/) — Travelers
+- 📍 **Location:** Hartford, CT
+- 💰 **Salary:** $142,900.00 - $235,800.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Staff AI/ML Software Engineer - Level 5](https://www.linkedin.com/jobs/view/4503427666/) — Northrop Grumman
+- 📍 **Location:** Colorado Springs, CO
+- 💰 **Salary:** $202,000.00 - $302,500.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed AI Engineer](https://www.linkedin.com/jobs/view/4503282999/) — Ocorian
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-17
+
+### [Azure Databricks Engineer (AI/ML) (Remote - US)](https://www.linkedin.com/jobs/view/4502331843/) — ICF
+- 📍 **Location:** Reston, VA
+- 💰 **Salary:** $98,614.00 - $167,644.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Azure Databricks Platform Administrator and Engineer (AI/ML) (Remote - US)](https://www.linkedin.com/jobs/view/4502330770/) — ICF
+- 📍 **Location:** Reston, VA
+- 💰 **Salary:** $131,256.00 - $223,134.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Gen AI/ML Engineer](https://www.linkedin.com/jobs/view/4503428940/) — Enterprise Engineering Inc. (EEI)
+- 📍 **Location:** Piscataway, NJ
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Research Scientist, Data-Driven AI for Robotics](https://www.linkedin.com/jobs/view/4502336601/) — NVIDIA
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Principal Data Scientist/Sr. Principal Data Scientist](https://www.linkedin.com/jobs/view/4503432696/) — Northrop Grumman
+- 📍 **Location:** Redondo Beach, CA
+- 💰 **Salary:** $129,500.00 - $194,500.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Research Scientist, Robotics Research -  PhD New College Grad 2027](https://www.linkedin.com/jobs/view/4502339477/) — NVIDIA
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-17
+
+### [Research Scientist I](https://www.linkedin.com/jobs/view/4502332414/) — CommonSpirit Health
+- 📍 **Location:** Phoenix, AZ
+- 🕒 **Posted:** 2026-12-17
+
+### [Research Scientist, Physics AI](https://www.linkedin.com/jobs/view/4502336388/) — Hextrion
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Research Scientist I](https://www.linkedin.com/jobs/view/4501647192/) — Dignity Health
+- 📍 **Location:** Phoenix, AZ
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Applied Research Scientist – Maternal & Child Health](https://www.linkedin.com/jobs/view/4501654329/) — Truveta
+- 📍 **Location:** Greater Seattle Area
+- 💰 **Salary:** $158,000 to $175,000
+- 🕒 **Posted:** 2026-12-17
+
+### [Member of Technical Staff, Robotics & Embodied AI Research](https://www.linkedin.com/jobs/view/4501652576/) — Farooq77 AI
+- 📍 **Location:** Indiana, United States
+- 💰 **Salary:** $500,000–$1,500,000 per year
+- 🕒 **Posted:** 2026-12-17
+
+### [Principal Research Scientist](https://www.linkedin.com/jobs/view/4502319724/) — CNA Corporation
+- 📍 **Location:** Arlington, VA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Principal Machine Learning Engineer](https://www.linkedin.com/jobs/view/4502341460/) — sambanova
+- 📍 **Location:** Austin, TX
+- 💰 **Salary:** $220,000 USD - $300,000 USD
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Scientist - Product & Process Development](https://www.linkedin.com/jobs/view/4502326411/) — Novonesis
+- 📍 **Location:** West Allis, WI
+- 💰 **Salary:** $80,000-$100,000
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior AI Researcher, Multimodal Models — Healthcare and Life Sciences](https://www.linkedin.com/jobs/view/4502334662/) — NVIDIA
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501647305/) — EY
+- 📍 **Location:** Tallahassee, FL
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [Quantitative ML Researcher (DB3F1F1)](https://www.linkedin.com/jobs/view/4503420085/) — Referment
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $275,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501653106/) — EY
+- 📍 **Location:** Miami, FL
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501641521/) — EY
+- 📍 **Location:** Boca Raton, FL
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Scientist Associate Sr -  Home Lending Data & Analytics](https://www.linkedin.com/jobs/view/4502328926/) — Archer
+- 📍 **Location:** Jacksonville, FL
+- 💰 **Salary:** $100,000.00/yr - $140,000.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Principal Forward Deployed AI Engineer](https://www.linkedin.com/jobs/view/4503419555/) — Verizon
+- 📍 **Location:** Basking Ridge, NJ
+- 💰 **Salary:** $120,500.00 - $231,000.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior AI Engineer](https://www.linkedin.com/jobs/view/4503437731/) — FourKites, Inc.
+- 📍 **Location:** Chicago, IL
+- 💰 **Salary:** $140,000 - $180,000
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501650172/) — EY
+- 📍 **Location:** Orlando, FL
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501643470/) — EY
+- 📍 **Location:** Tampa, FL
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501635891/) — EY
+- 📍 **Location:** Cleveland, OH
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501638656/) — EY
+- 📍 **Location:** Charlotte, NC
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501640530/) — EY
+- 📍 **Location:** Indianapolis, IN
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501638652/) — EY
+- 📍 **Location:** Cincinnati, OH
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [AID&E - Strategy Analytics & Governance - Data Science & Analytics - Senior - Consulting](https://www.linkedin.com/jobs/view/4501638657/) — EY
+- 📍 **Location:** Columbus, OH
+- 💰 **Salary:** $127,400 to $212,300
+- 🕒 **Posted:** 2026-12-17
+
+### [Sr/ Principal AI Software Engineer](https://www.linkedin.com/jobs/view/4503448015/) — Northrop Grumman
+- 📍 **Location:** Dulles Town Center, VA
+- 💰 **Salary:** $142,500.00 - $214,000.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502334738/) — EY
+- 📍 **Location:** Indianapolis, IN
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502336691/) — EY
+- 📍 **Location:** Louisville, KY
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior solutions architect (Central)](https://www.linkedin.com/jobs/view/4503428248/) — WRITER
+- 📍 **Location:** Chicago, IL
+- 💰 **Salary:** $194,000.00/yr - $228,000.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [AI Manufacturing Forward Deployed Strategist](https://www.linkedin.com/jobs/view/4499814687/) — Sutra.AI
+- 📍 **Location:** Detroit, MI
+- 🕒 **Posted:** 2026-12-17
+
+### [Solutions Architect](https://www.linkedin.com/jobs/view/4475714268/) — ICF
+- 📍 **Location:** Montgomery, AL
+- 💰 **Salary:** $119,323.00 - $202,850.00
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502336679/) — EY
+- 📍 **Location:** Cincinnati, OH
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Lead Solution Architect, Databricks](https://www.linkedin.com/jobs/view/4503454117/) — Genworth
+- 📍 **Location:** Richmond, VA
+- 💰 **Salary:** $128,700-$199,000
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior AI Architect, Foundation Models and SoC Co-Design – Autonomous Vehicles](https://www.linkedin.com/jobs/view/4502341465/) — NVIDIA
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Sr. Associate, Product Management – Applied AI Platforms](https://www.linkedin.com/jobs/view/4501656019/) — Baker Tilly US
+- 📍 **Location:** Greater Tampa Bay Area
+- 💰 **Salary:** $66,100 to $114,020
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502341544/) — EY
+- 📍 **Location:** Las Vegas, NV
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502352139/) — EY
+- 📍 **Location:** Pittsburgh, PA
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Solution Architect CareGuidance](https://www.linkedin.com/jobs/view/4503411962/) — Netsmart
+- 📍 **Location:** Overland Park, KS
+- 🕒 **Posted:** 2026-12-17
+
+### [Sr Agentic AI Engineer](https://www.linkedin.com/jobs/view/4501660290/) — The Brixton Group
+- 📍 **Location:** Irving, TX
+- 🕒 **Posted:** 2026-12-17
+
+### [Lead Engineer, AI & Automation](https://www.linkedin.com/jobs/view/4488578680/) — Carex Consulting Group
+- 📍 **Location:** Lake Forest, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior OneStream Solution Architect](https://www.linkedin.com/jobs/view/4497459520/) — Baker Tilly US
+- 📍 **Location:** Washington, DC
+- 💰 **Salary:** $133,100 to $262,600
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502348271/) — EY
+- 📍 **Location:** Tulsa, OK
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502345375/) — EY
+- 📍 **Location:** Charlotte, NC
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502329917/) — EY
+- 📍 **Location:** Salt Lake City, UT
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502330891/) — EY
+- 📍 **Location:** Baton Rouge, LA
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502332882/) — EY
+- 📍 **Location:** Huntsville, AL
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502331964/) — EY
+- 📍 **Location:** Orlando, FL
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502328964/) — EY
+- 📍 **Location:** San Antonio, TX
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502340550/) — EY
+- 📍 **Location:** Houston, TX
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502352145/) — EY
+- 📍 **Location:** Oklahoma City, OK
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502330888/) — EY
+- 📍 **Location:** Columbus, OH
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502347339/) — EY
+- 📍 **Location:** St Louis, MO
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502352152/) — EY
+- 📍 **Location:** Toledo, OH
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502341547/) — EY
+- 📍 **Location:** Greenville, SC
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502341546/) — EY
+- 📍 **Location:** Rogers, AR
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502348263/) — EY
+- 📍 **Location:** Kansas City, MO
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502347344/) — EY
+- 📍 **Location:** Jacksonville, FL
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502340544/) — EY
+- 📍 **Location:** Des Moines, IA
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502338576/) — EY
+- 📍 **Location:** Portland, OR
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502343455/) — EY
+- 📍 **Location:** Austin, TX
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Forward Deployed Engineer - Model Engineering - Staff 2 - Consulting - OPEN Location](https://www.linkedin.com/jobs/view/4502337686/) — EY
+- 📍 **Location:** Tampa, FL
+- 💰 **Salary:** $91,400 to $136,900
+- 🕒 **Posted:** 2026-12-17
+
+### [Staff Applied AI/ML Engineer - Clinical](https://www.linkedin.com/jobs/view/4503294565/) — Amae Health
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $185,000 to $210,000 per year
+- 🕒 **Posted:** 2026-12-16
