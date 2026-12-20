@@ -1,76 +1,117 @@
 # 🔥 LinkedIn — ML / AI / Data Science Roles
-*Last updated: 2026-12-19 22:32 UTC*
+*Last updated: 2026-12-20 01:53 UTC*
 
-**15 new role(s)** since last run · 43 total in last 4h
+**24 new role(s)** since last run · 26 total in last 4h
 
-### [Staff Machine Learning Infrastructure Engineer | Research Platform Engineering #5062](https://www.linkedin.com/jobs/view/4503384478/) — GRAIL
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $190k - $251k
-- 🕒 **Posted:** 2026-12-19
+### [Senior/Principal AI & Data Solutions Architect](https://www.linkedin.com/jobs/view/4504370998/) — Metis Strategy
+- 📍 **Location:** Walnut Creek, CA
+- 🕒 **Posted:** 2026-12-20
 
-### [Site Reliability Engineer, Applied Machine Learning (Night-Shift)](https://www.linkedin.com/jobs/view/4504366827/) — TikTok USDS Joint Venture
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $128000 - $316800 annually
-- 🕒 **Posted:** 2026-12-19
+### [Acceleration Center - AI Developer - Senior Associate](https://www.linkedin.com/jobs/view/4504387307/) — PwC
+- 📍 **Location:** Houston, TX
+- 💰 **Salary:** $77,000 - $202,000
+- 🕒 **Posted:** 2026-12-20
 
-### [Software Quality Engineer - AI & Automation](https://www.linkedin.com/jobs/view/4504376529/) — TikTok USDS Joint Venture
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $122400 - $266000 annually
-- 🕒 **Posted:** 2026-12-19
+### [Acceleration Center - AI Developer - Senior Associate](https://www.linkedin.com/jobs/view/4504381639/) — PwC
+- 📍 **Location:** Philadelphia, PA
+- 💰 **Salary:** $77,000 - $202,000
+- 🕒 **Posted:** 2026-12-20
 
-### [Senior Staff AI Engineer (Remote Eligible)](https://www.linkedin.com/jobs/view/4471659878/) — Capital One
-- 📍 **Location:** McLean, VA
-- 💰 **Salary:** $286,200 - $326,700
-- 🕒 **Posted:** 2026-12-19
+### [Acceleration Center - AI Developer - Senior Associate](https://www.linkedin.com/jobs/view/4504379696/) — PwC
+- 📍 **Location:** Florham Park, NJ
+- 💰 **Salary:** $77,000 - $202,000
+- 🕒 **Posted:** 2026-12-20
 
-### [Data Scientist, Principal - AI Product Engineering](https://www.linkedin.com/jobs/view/4481631046/) — Stellarus
-- 📍 **Location:** California, United States
-- 💰 **Salary:** $161300.00 to $241900.00
-- 🕒 **Posted:** 2026-12-19
+### [Acceleration Center - AI Developer - Senior Associate](https://www.linkedin.com/jobs/view/4504375911/) — PwC
+- 📍 **Location:** Boston, MA
+- 💰 **Salary:** $77,000 - $202,000
+- 🕒 **Posted:** 2026-12-20
 
-### [Snowflake AI Solution Architect](https://www.linkedin.com/jobs/view/4503389299/) — Photon
-- 📍 **Location:** Las Vegas, NV
-- 💰 **Salary:** $80.00/hr - $90.00/hr
-- 🕒 **Posted:** 2026-12-19
+### [Acceleration Center - AI Developer - Senior Associate](https://www.linkedin.com/jobs/view/4504375914/) — PwC
+- 📍 **Location:** Dallas, TX
+- 💰 **Salary:** $77,000 - $202,000
+- 🕒 **Posted:** 2026-12-20
 
-### [AI Product Engineer](https://www.linkedin.com/jobs/view/4502599422/) — AustinWorks
+### [Acceleration Center - AI Developer - Senior Associate](https://www.linkedin.com/jobs/view/4504379693/) — PwC
+- 📍 **Location:** Austin, TX
+- 💰 **Salary:** $77,000 - $202,000
+- 🕒 **Posted:** 2026-12-20
+
+### [Acceleration Center - AI Developer - Senior Associate](https://www.linkedin.com/jobs/view/4504379689/) — PwC
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $180,000.00/yr - $270,000.00/yr
+- 💰 **Salary:** $77,000 - $202,000
+- 🕒 **Posted:** 2026-12-20
+
+### [Quantitative ML Researcher (5EDB3F1)](https://www.linkedin.com/jobs/view/4504388319/) — Referment
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $275,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-20
+
+### [Research Engineer, Life Sciences](https://www.linkedin.com/jobs/view/4503376877/) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $350,000 - $500,000 USD
 - 🕒 **Posted:** 2026-12-19
 
-### [Mid-Level Java Developer - AI/ML](https://www.linkedin.com/jobs/view/4504382188/) — Digital Links Inc
+### [Research Scientist, Life Sciences](https://www.linkedin.com/jobs/view/4503386542/) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $300,000 - $320,000 USD
+- 🕒 **Posted:** 2026-12-19
+
+### [Applied Scientist , Amazon Customer Service](https://www.linkedin.com/jobs/view/4502806282/) — Amazon Science
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-19
+
+### [Public Health and Clinical Data Science, Modeling, and Decision Analysis – Assistant, Associate, or Full Specialist](https://www.linkedin.com/jobs/view/4501413728/) — University of California, San Francisco
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $65,800 - $201,700
+- 🕒 **Posted:** 2026-12-19
+
+### [Research Engineer, Post-Training Model Evaluations](https://www.linkedin.com/jobs/view/4503394217/) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $500,000 - $850,000 USD
+- 🕒 **Posted:** 2026-12-19
+
+### [Principal AI Developer](https://www.linkedin.com/jobs/view/4504391086/) — Energy Transfer
+- 📍 **Location:** Houston, TX
+- 🕒 **Posted:** 2026-12-19
+
+### [Senior Data Scientist - Remote](https://www.linkedin.com/jobs/view/4504386245/) — UnitedHealthcare
+- 📍 **Location:** Minnetonka, MN
+- 💰 **Salary:** $91,700 - $163,700 annually
+- 🕒 **Posted:** 2026-12-19
+
+### [Principal AI/ML Engineer Remote Nationwide or Office-Based in MN/DC](https://www.linkedin.com/jobs/view/4504379556/) — Optum
+- 📍 **Location:** Minnetonka, MN
+- 💰 **Salary:** $145,500 - $249,500 annually
+- 🕒 **Posted:** 2026-12-19
+
+### [Research Engineer, Visual Knowledge Work](https://www.linkedin.com/jobs/view/4503386541/) — Anthropic
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $350,000 - $850,000 USD
+- 🕒 **Posted:** 2026-12-19
+
+### [Senior Applied Scientist- Robotics/AI Motor, Fauna](https://www.linkedin.com/jobs/view/4502800347/) — Amazon Science
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-19
 
-### [Applied AI Architect - Seedance / Seedream / Seed Audio](https://www.linkedin.com/jobs/view/4503373945/) — ByteDance
-- 📍 **Location:** Los Angeles, CA
-- 💰 **Salary:** $96565 - $196148 annually
+### [Applied Scientist- Robotics/AI Motor, Fauna](https://www.linkedin.com/jobs/view/4502594815/) — Amazon Science
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-19
 
-### [Applied AI Architect - Seedance / Seedream / Seed Audio](https://www.linkedin.com/jobs/view/4503393110/) — ByteDance
-- 📍 **Location:** New York, United States
-- 💰 **Salary:** $101648 - $206471 annually
+### [Applied Scientist, Manipulation, Fauna](https://www.linkedin.com/jobs/view/4502587914/) — Amazon Science
+- 📍 **Location:** Bellevue, WA
 - 🕒 **Posted:** 2026-12-19
 
-### [Full-Stack Engineer 4 (Python, Java, AWS, CI/CD, GenAI) (Enterprise Platforms Technology)](https://www.linkedin.com/jobs/view/4472011717/) — Capital One
-- 📍 **Location:** McLean, VA
-- 💰 **Salary:** $197,300 - $225,100
+### [Data Scientist](https://www.linkedin.com/jobs/view/4503393252/) — Base-2 Solutions
+- 📍 **Location:** Bethesda, MD
 - 🕒 **Posted:** 2026-12-19
 
-### [Data & AI Engineer II](https://www.linkedin.com/jobs/view/4504382347/) — CareDx, Inc.
-- 📍 **Location:** Brisbane, CA
-- 💰 **Salary:** $133,000—$166,000 USD
+### [Research Engineer, Code RL (Reinforcement Learning)](https://www.linkedin.com/jobs/view/4503391271/) — Anthropic
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $500,000 - $850,000 USD
 - 🕒 **Posted:** 2026-12-19
 
-### [Platform Engineer - AI Storage](https://www.linkedin.com/jobs/view/4503382485/) — Headway Tek Inc
-- 📍 **Location:** Washington, DC
-- 🕒 **Posted:** 2026-12-19
-
-### [Solutions Architect](https://www.linkedin.com/jobs/view/4497560761/) — E-470 Public Highway Authority
-- 📍 **Location:** Aurora, CO
-- 🕒 **Posted:** 2026-12-19
-
-### [Java Solutions Architect](https://www.linkedin.com/jobs/view/4503374865/) — Photon
-- 📍 **Location:** Las Vegas, NV
-- 💰 **Salary:** $70.00/hr - $80.00/hr
+### [Research Engineer, Machine Learning (RL Velocity)](https://www.linkedin.com/jobs/view/4503397095/) — Anthropic
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $500,000 - $850,000 USD
 - 🕒 **Posted:** 2026-12-19
