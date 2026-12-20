@@ -1,5 +1,5 @@
 # 🟩 Glassdoor — ML / AI / Data Science Roles
-*Last updated: 2026-12-20 02:00 UTC*
+*Last updated: 2026-12-20 17:57 UTC*
 
 **0 new role(s)** since last run · 21 total in last 24h
 
