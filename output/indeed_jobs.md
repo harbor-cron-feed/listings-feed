@@ -1,44 +1,31 @@
 # 🟦 Indeed — ML / AI / Data Science Roles
-*Last updated: 2026-12-25 18:24 UTC*
+*Last updated: 2026-12-25 23:07 UTC*
 
-**6 new role(s)** since last run · 29 total in last 24h
+**4 new role(s)** since last run · 12 total in last 24h
 
-### [Founding AI Engineer](https://www.indeed.com/viewjob?jk=3eb7ab50b528e9f0) — KITA
+### [Mid-Level AI Engineer](https://www.indeed.com/viewjob?jk=26d694c277606439) — CLERA
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $150k–$220k/yr
+- 💰 **Salary:** $150k–$180k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-25
 
-### [Senior AI Engineer](https://www.indeed.com/viewjob?jk=5d3cb882e5cc4b0c) — 9series
-- 📍 **Location:** Seattle, WA, USA
+### [Data Scientist](https://www.indeed.com/viewjob?jk=c02eb8b3bdbfdd39) — CLERA
+- 📍 **Location:** San Francisco, CA, USA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-25
 
-### [A/AI Machine Learning Engineering Sr](https://www.indeed.com/viewjob?jk=e4b243c81e62031c) — Lockheed Martin
+### [Solutions Architect (SMB)](https://www.indeed.com/viewjob?jk=c3469dbbc65d6f29) — GitLab Inc
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $88k–$228k/yr
+- 💰 **Salary:** $113k–$159k/yr
 - **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-25
 
-### [Forward Deployed Engineer](https://www.indeed.com/viewjob?jk=06ad5786b76d6589) — MindChat
+### [Solutions Architect - Financial Services](https://www.indeed.com/viewjob?jk=716bb5b05389316e) — GitLab Inc
 - 📍 **Location:** Remote, USA
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-25
-
-### [Data Scientist IV - Remote](https://www.indeed.com/viewjob?jk=69ad98cc22f79944) — CSAA Insurance Group, a AAA Insurer
-- 📍 **Location:** Pierre, SD, USA
-- 💰 **Salary:** $123k–$164k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-24
-
-### [Senior Solutions Architect (West)](https://www.indeed.com/viewjob?jk=d5fa3060357acf85) — GitLab Inc
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $137k–$192k/yr
+- 💰 **Salary:** $113k–$159k/yr
 - **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-25
