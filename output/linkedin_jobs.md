@@ -1,67 +1,90 @@
 # 🔥 LinkedIn — ML / AI / Data Science Roles
-*Last updated: 2026-12-25 22:53 UTC*
+*Last updated: 2026-12-26 01:58 UTC*
 
-**14 new role(s)** since last run · 68 total in last 4h
+**20 new role(s)** since last run · 26 total in last 4h
 
-### [Sr. AI / Machine Learning Platform Engineer - Voice Agents](https://www.linkedin.com/jobs/view/4472829614/) — Skyrocket Ventures
+### [Data Scientist, SPX AI Lab, SPX Science](https://www.linkedin.com/jobs/view/4506377426/) — Annapurna Labs
+- 📍 **Location:** Cupertino, CA
+- 🕒 **Posted:** 2026-12-26
+
+### [AI Engineer](https://www.linkedin.com/jobs/view/4505265620/) — Hader Solutions
+- 📍 **Location:** Linthicum, MD
+- 🕒 **Posted:** 2026-12-26
+
+### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4505264678/) — Strive Solutions
+- 📍 **Location:** McLean, VA
+- 🕒 **Posted:** 2026-12-26
+
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4505278062/) — Boulder Connect
+- 📍 **Location:** Boca Raton, FL
+- 🕒 **Posted:** 2026-12-26
+
+### [Applied AI/ML Engineer](https://www.linkedin.com/jobs/view/4505262671/) — Boulder Connect
+- 📍 **Location:** Springfield, VA
+- 🕒 **Posted:** 2026-12-26
+
+### [AI Software Engineer](https://www.linkedin.com/jobs/view/4428765521/) — Broadcom
+- 📍 **Location:** Fort Collins, CO
+- 🕒 **Posted:** 2026-12-26
+
+### [AI Application Developer](https://www.linkedin.com/jobs/view/4505258823/) — Strive Solutions
+- 📍 **Location:** Plymouth, MN
+- 🕒 **Posted:** 2026-12-26
+
+### [Data Scientist](https://www.linkedin.com/jobs/view/4505259854/) — Boulder Connect
+- 📍 **Location:** Englewood, CO
+- 🕒 **Posted:** 2026-12-26
+
+### [Senior AI Platform Engineer](https://www.linkedin.com/jobs/view/4505264654/) — Hader Solutions
+- 📍 **Location:** Chillum, MD
+- 🕒 **Posted:** 2026-12-26
+
+### [Principal Technical Consultant, Air Quality](https://www.linkedin.com/jobs/view/4504282175/) — ERM
+- 📍 **Location:** Indianapolis, IN
+- 🕒 **Posted:** 2026-12-26
+
+### [Lead Data Solution Architect](https://www.linkedin.com/jobs/view/4505259830/) — Boulder Connect
+- 📍 **Location:** Richmond, VA
+- 🕒 **Posted:** 2026-12-26
+
+### [Senior GenAI Data Scientist - GenAI & AI Agents, AGS NAMER Specialist Team](https://www.linkedin.com/jobs/view/4504270743/) — Amazon Science
+- 📍 **Location:** East Palo Alto, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Research Scientist, Discovery (Engineering & Applied Sciences)](https://www.linkedin.com/jobs/view/4505256965/) — Anthropic
 - 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $500,000 - $850,000 USD
 - 🕒 **Posted:** 2026-12-25
 
-### [AI Engineer](https://www.linkedin.com/jobs/view/4504261975/) — Alfa AI
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $168,000.00/yr - $235,000.00/yr
+### [Research Engineer, RL Engineering](https://www.linkedin.com/jobs/view/4505273152/) — Anthropic
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $500,000 - $850,000 USD
 - 🕒 **Posted:** 2026-12-25
 
-### [Generative AI Security Testing Architect](https://www.linkedin.com/jobs/view/4506360653/) — TikTok USDS Joint Venture
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $218400 - $480000 annually
-- 🕒 **Posted:** 2026-12-25
-
-### [Site Reliability Engineer, Cloud & Agentic Infrastructure](https://www.linkedin.com/jobs/view/4505265474/) — Straiker
-- 📍 **Location:** Mountain View, CA
-- 💰 **Salary:** $220,000 – $300,000 USD
-- 🕒 **Posted:** 2026-12-25
-
-### [Senior Staff Software Engineer, Agentic Systems - Moveworks](https://www.linkedin.com/jobs/view/4498170635/) — ServiceNow
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [Lead Machine Learning Engineer](https://www.linkedin.com/jobs/view/4505269215/) — GSPANN Technologies, Inc
+### [Principal Applied AI/ML Scientist](https://www.linkedin.com/jobs/view/4504279281/) — lululemon
 - 📍 **Location:** Seattle, WA
+- 💰 **Salary:** $266,720 - $350,070 annually
 - 🕒 **Posted:** 2026-12-25
 
-### [AI Technical Lead (Agentic/Generative AI)](https://www.linkedin.com/jobs/view/4504024319/) — Photon
-- 📍 **Location:** Chicago, IL
+### [Applied Scientist, Internal Audit](https://www.linkedin.com/jobs/view/4504267851/) — Amazon Science
+- 📍 **Location:** Arlington, VA
 - 🕒 **Posted:** 2026-12-25
 
-### [AI Technical Lead (Agentic/Generative AI)](https://www.linkedin.com/jobs/view/4504028145/) — Photon
-- 📍 **Location:** Dallas, TX
+### [Principal Software Engineer, Data and AI Platforms](https://www.linkedin.com/jobs/view/4504276407/) — lululemon
+- 📍 **Location:** Seattle, WA
+- 💰 **Salary:** $205,600 - $269,900 annually
 - 🕒 **Posted:** 2026-12-25
 
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4505254903/) — Propeller
-- 📍 **Location:** Denver, CO
-- 💰 **Salary:** $150,000.00/yr - $165,000.00/yr
+### [FDE-AI Solutions Architect, CCaaS](https://www.linkedin.com/jobs/view/4503869050/) — Genesys
+- 📍 **Location:** North Carolina, United States
+- 💰 **Salary:** $84,800.00 - $149,000.00
 - 🕒 **Posted:** 2026-12-25
 
-### [Field CTO - Digital and AI Engineering](https://www.linkedin.com/jobs/view/4504270682/) — Altimetrik
-- 📍 **Location:** New York, United States
+### [Data Scientist](https://www.linkedin.com/jobs/view/4505257811/) — Base-2 Solutions
+- 📍 **Location:** Bethesda, MD
 - 🕒 **Posted:** 2026-12-25
 
-### [Senior Staff Software Engineer, AI-Native Engineering - Flow](https://www.linkedin.com/jobs/view/4498171628/) — ServiceNow
-- 📍 **Location:** San Diego, CA
-- 💰 **Salary:** $171,900 - $300,800
-- 🕒 **Posted:** 2026-12-25
-
-### [Research Scientists ( multiple positions ) - Analytical Chemists & Synthetic Chemists (Hybrid)](https://www.linkedin.com/jobs/view/4506361791/) — Carnegie Mellon University
-- 📍 **Location:** Pittsburgh, PA
-- 🕒 **Posted:** 2026-12-25
-
-### [AI Architect (AI Architect (Agentic/Generative AI)](https://www.linkedin.com/jobs/view/4504064259/) — Photon
-- 📍 **Location:** Chicago, IL
-- 💰 **Salary:** $180.00/yr - $210.00/yr
-- 🕒 **Posted:** 2026-12-25
-
-### [AI Architect (Agentic/Generative AI)](https://www.linkedin.com/jobs/view/4503628244/) — Photon
-- 📍 **Location:** Dallas, TX
-- 💰 **Salary:** $160.00/yr - $190.00/yr
+### [Research Engineer / Research Scientist, Tokens](https://www.linkedin.com/jobs/view/4505272181/) — Anthropic
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $350,000 - $500,000 USD
 - 🕒 **Posted:** 2026-12-25
