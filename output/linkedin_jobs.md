@@ -1,51 +1,147 @@
 # 🔥 LinkedIn — ML / AI / Data Science Roles
-*Last updated: 2026-12-27 22:39 UTC*
+*Last updated: 2026-12-28 02:00 UTC*
 
-**11 new role(s)** since last run · 45 total in last 4h
+**30 new role(s)** since last run · 31 total in last 4h
 
-### [Staff AI Systems Thermal Engineer](https://www.linkedin.com/jobs/view/4489025741/) — Broadcom
-- 📍 **Location:** San Jose, CA
+### [AI Software Engineer](https://www.linkedin.com/jobs/view/4428765521/) — Broadcom
+- 📍 **Location:** Fort Collins, CO
+- 🕒 **Posted:** 2026-12-28
+
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4505530747/) — Darwill
+- 📍 **Location:** Oakbrook Terrace, IL
+- 💰 **Salary:** $110,000.00/yr - $125,000.00/yr
+- 🕒 **Posted:** 2026-12-28
+
+### [AI Engineer – Python](https://www.linkedin.com/jobs/view/4501605530/) — Synechron
+- 📍 **Location:** Charlotte, NC
+- 💰 **Salary:** $90,000.00/yr - $96,000.00/yr
+- 🕒 **Posted:** 2026-12-28
+
+### [Senior Consultant, AI/ML Engineer](https://www.linkedin.com/jobs/view/4449234234/) — Horizontal Talent
+- 📍 **Location:** Minneapolis, MN
+- 💰 **Salary:** $69 - $107 per hour
+- 🕒 **Posted:** 2026-12-28
+
+### [Sr. GenAI/Agentic AI Engineer](https://www.linkedin.com/jobs/view/4485000252/) — Horizontal Talent
+- 📍 **Location:** Minneapolis, MN
+- 💰 **Salary:** $60 - $96 per hour
+- 🕒 **Posted:** 2026-12-28
+
+### [GenAI Architect – Agentic Solutions](https://www.linkedin.com/jobs/view/4496820627/) — Synechron
+- 📍 **Location:** Charlotte, NC
+- 💰 **Salary:** $120,000.00/yr - $150,000.00/yr
+- 🕒 **Posted:** 2026-12-28
+
+### [Deep Learning Engineer (Chinese speaking)](https://www.linkedin.com/jobs/view/4505531710/) — Gravitas Recruitment Group (Global) Ltd
+- 📍 **Location:** New York, United States
+- 🕒 **Posted:** 2026-12-28
+
+### [Data Scientist](https://www.linkedin.com/jobs/view/4500740702/) — Horizontal Talent
+- 📍 **Location:** Minneapolis, MN
+- 💰 **Salary:** $62 - $76 per hour
+- 🕒 **Posted:** 2026-12-28
+
+### [Adobe Multi Solutions Architect](https://www.linkedin.com/jobs/view/4487849387/) — Horizontal Talent
+- 📍 **Location:** Chattanooga, TN
+- 💰 **Salary:** $175,000 - $200,000 per year
+- 🕒 **Posted:** 2026-12-28
+
+### [Cloud Solutions Architect - Azure Integration & Data Protection](https://www.linkedin.com/jobs/view/4503004824/) — AIS (Applied Information Sciences)
+- 📍 **Location:** Virginia, United States
+- 💰 **Salary:** $138,000-$209,000 per year
+- 🕒 **Posted:** 2026-12-28
+
+### [Founding ML Engineer](https://www.linkedin.com/jobs/view/4506663512/) — Asage AI
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-27
 
-### [Principal Quantum Error Correction Research Scientist, Applied Research](https://www.linkedin.com/jobs/view/4489899486/) — NVIDIA
-- 📍 **Location:** Santa Clara, CA
+### [Founding Research Engineer](https://www.linkedin.com/jobs/view/4506670400/) — Asage AI
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-27
 
-### [Generative AI Engineer](https://www.linkedin.com/jobs/view/4506661385/) — Atlantic Partners Corporation
+### [Staff Research Engineer, Discovery Team](https://www.linkedin.com/jobs/view/4505522911/) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $350,000 - $850,000 USD
+- 🕒 **Posted:** 2026-12-27
+
+### [Research Scientist, Discovery (Engineering & Applied Sciences)](https://www.linkedin.com/jobs/view/4505537262/) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $500,000 - $850,000 USD
+- 🕒 **Posted:** 2026-12-27
+
+### [Research Engineer, Pretraining Scaling](https://www.linkedin.com/jobs/view/4505528754/) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $350,000 - $850,000 USD
+- 🕒 **Posted:** 2026-12-27
+
+### [Research Engineer, Production Model Post-Training](https://www.linkedin.com/jobs/view/4505535376/) — Anthropic
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $350,000 - $500,000 USD
+- 🕒 **Posted:** 2026-12-27
+
+### [Research Engineer, RL Engineering](https://www.linkedin.com/jobs/view/4505536366/) — Anthropic
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $500,000 - $850,000 USD
+- 🕒 **Posted:** 2026-12-27
+
+### [Research Engineer / Scientist, Alignment](https://www.linkedin.com/jobs/view/4505537267/) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $350,000 - $500,000 USD
+- 🕒 **Posted:** 2026-12-27
+
+### [Staff+ Research Scientist, Multi-Agent](https://www.linkedin.com/jobs/view/4505521952/) — Anthropic
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $500,000 - $850,000 USD
+- 🕒 **Posted:** 2026-12-27
+
+### [Artificial Intelligence/Machine Learning (AI/ML) Engineer](https://www.linkedin.com/jobs/view/4505542153/) — Base-2 Solutions
+- 📍 **Location:** Annapolis Junction, MD
+- 🕒 **Posted:** 2026-12-27
+
+### [Research Engineer, Knowledge Team](https://www.linkedin.com/jobs/view/4505531582/) — Anthropic
 - 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $250,000.00/yr - $350,000.00/yr
+- 💰 **Salary:** $350,000 - $850,000 USD
 - 🕒 **Posted:** 2026-12-27
 
-### [Mid Data Scientist](https://www.linkedin.com/jobs/view/4506654546/) — Prescient Edge
-- 📍 **Location:** Fort Liberty, NC
+### [Software Developer - AI Transformation](https://www.linkedin.com/jobs/view/4506656749/) — Medical Mutual
+- 📍 **Location:** Cleveland, OH
 - 🕒 **Posted:** 2026-12-27
 
-### [Java Solution Architect – AI & Cloud Integration - HBITS-08-15208](https://www.linkedin.com/jobs/view/4506671132/) — Greycell Labs Inc
-- 📍 **Location:** Albany, NY
+### [Machine Learning Hardware Engineer (SW/HW co-design)](https://www.linkedin.com/jobs/view/4505527746/) — Fintal Partners
+- 📍 **Location:** Chicago, IL
+- 💰 **Salary:** $400,000.00/yr - $1,500,000.00/yr
 - 🕒 **Posted:** 2026-12-27
 
-### [Data Scientist I](https://www.linkedin.com/jobs/view/4506661367/) — Resurgent Capital Services
-- 📍 **Location:** Greenville, SC
-- 🕒 **Posted:** 2026-12-27
-
-### [Data Scientist](https://www.linkedin.com/jobs/view/4505520806/) — Evlo AI
-- 📍 **Location:** Phoenix, AZ
-- 🕒 **Posted:** 2026-12-27
-
-### [MLOps Engineer](https://www.linkedin.com/jobs/view/4505530530/) — Evlo AI
-- 📍 **Location:** San Diego, CA
-- 🕒 **Posted:** 2026-12-27
-
-### [Artificial Intelligence Engineer](https://www.linkedin.com/jobs/view/4503229782/) — Atlantic Partners Corporation
-- 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $175,000.00/yr - $200,000.00/yr
-- 🕒 **Posted:** 2026-12-27
-
-### [AI Solutions Specialist / Senior AI Solutions Specialist](https://www.linkedin.com/jobs/view/4506651936/) — Activ8 Recruitment & Solutions
+### [ML/Research Engineer, Safeguards](https://www.linkedin.com/jobs/view/4505525828/) — Anthropic
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $150,000.00/yr - $250,000.00/yr
+- 💰 **Salary:** $350,000 - $500,000 USD
 - 🕒 **Posted:** 2026-12-27
 
-### [SME Decision Scientist](https://www.linkedin.com/jobs/view/4506650890/) — Prescient Edge
-- 📍 **Location:** Charlottesville, VA
+### [Data Scientist Level 2](https://www.linkedin.com/jobs/view/4505531584/) — Base-2 Solutions
+- 📍 **Location:** Annapolis Junction, MD
+- 🕒 **Posted:** 2026-12-27
+
+### [Research Engineer / Research Scientist, Tokens](https://www.linkedin.com/jobs/view/4505532488/) — Anthropic
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $350,000 - $500,000 USD
+- 🕒 **Posted:** 2026-12-27
+
+### [Research Engineer, Machine Learning (Reinforcement Learning)](https://www.linkedin.com/jobs/view/4505537261/) — Anthropic
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $500,000 - $850,000 USD
+- 🕒 **Posted:** 2026-12-27
+
+### [Software Engineer - Agentic AI](https://www.linkedin.com/jobs/view/4505528736/) — Engtal
+- 📍 **Location:** Chicago, IL
+- 💰 **Salary:** $80,000.00/yr - $120,000.00/yr
+- 🕒 **Posted:** 2026-12-27
+
+### [Appian Solution Architect](https://www.linkedin.com/jobs/view/4506671352/) — Guidehouse
+- 📍 **Location:** McLean, VA
+- 💰 **Salary:** $171,000.00-$285,000.00
+- 🕒 **Posted:** 2026-12-27
+
+### [Appian Solution Architect](https://www.linkedin.com/jobs/view/4506656758/) — Guidehouse
+- 📍 **Location:** San Antonio, TX
+- 💰 **Salary:** $171,000.00-$285,000.00
 - 🕒 **Posted:** 2026-12-27
