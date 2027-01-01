@@ -1,163 +1,140 @@
 # 🟦 Indeed — ML / AI / Data Science Roles
-*Last updated: 2026-12-30 22:41 UTC*
+*Last updated: 2027-01-01 04:05 UTC*
 
-**24 new role(s)** since last run · 39 total in last 24h
+**21 new role(s)** since last run · 21 total in last 24h
 
-### [Senior Quantitative UX Researcher, AI Enablement](https://www.indeed.com/viewjob?jk=9a01f1db2da387da) — Google
+### [Applied Scientist, AWS Neuron Science - Core Algorithm](https://www.indeed.com/viewjob?jk=6aafa46322d3945c) — Amazon Web Services
+- 📍 **Location:** Cupertino, CA, USA
+- 💰 **Salary:** $172k–$222k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-31
+
+### [Early Careers: Applied AI Engineer](https://www.indeed.com/viewjob?jk=783c6029fe85372d) — Fortinet
 - 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $159k–$230k/yr
+- 💰 **Salary:** $102k–$124k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
+- 🕒 **Posted:** 2027-01-01
 
-### [Senior Software Engineer, AI/ML GenAI](https://www.indeed.com/viewjob?jk=0d60f1b28468b6bc) — Google
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $174k–$252k/yr
+### [Founding Engineer, Recommender Systems](https://www.indeed.com/viewjob?jk=036591ae759e7ecb) — CLERA
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $130k–$170k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
+- 🕒 **Posted:** 2026-12-31
 
-### [Senior Staff Software Engineer, AI/ML, Retail Ads on Gemini](https://www.indeed.com/viewjob?jk=8873253c2757ec92) — Google
-- 📍 **Location:** Mountain View, CA, USA
-- 💰 **Salary:** $262k–$364k/yr
+### [Forward Deployed Software Engineer](https://www.indeed.com/viewjob?jk=16294832beef235d) — OutSystems
+- 📍 **Location:** San Francisco Bay Area, CA, USA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
+- 🕒 **Posted:** 2026-12-31
 
-### [Firmware Engineer - AI System/OpenBMC](https://www.indeed.com/viewjob?jk=d9acfde2aeb80344) — Hyve Solutions
-- 📍 **Location:** Fremont, CA, USA
-- 💰 **Salary:** $214k–$290k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [Senior Product Data Scientist, ML Resource Efficiency](https://www.indeed.com/viewjob?jk=c82bbde043bf45be) — Google
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $163k–$236k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [Solutions Architect III - AMZ27601.1](https://www.indeed.com/viewjob?jk=2a6815e366e294e6) — Amazon Web Services
-- 📍 **Location:** Santa Clara, CA, USA
-- 💰 **Salary:** $177k–$239k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [Automation Solutions Architect](https://www.indeed.com/viewjob?jk=26c6b49020203bc9) — VIAVI Solutions
-- 📍 **Location:** San Jose, CA, USA
-- 💰 **Salary:** $144k–$266k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [Senior Software Engineer, AI/ML GenAI](https://www.indeed.com/viewjob?jk=582bc0c20c26a509) — Google
-- 📍 **Location:** Kirkland, WA, USA
-- 💰 **Salary:** $174k–$252k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [Drone Controls Research Scientist, Prime Air, Drone Guidance Navigation and Controls](https://www.indeed.com/viewjob?jk=98f431a6de669306) — Amazon.com
+### [Principal Applied Scientist, Music Catalog and Search, Amazon Music Search and Catalog](https://www.indeed.com/viewjob?jk=843899d7068d1247) — Amazon.com
 - 📍 **Location:** Seattle, WA, USA
-- 💰 **Salary:** $136k–$184k/yr
+- 💰 **Salary:** $229k–$309k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
+- 🕒 **Posted:** 2026-12-31
 
-### [Forward Deployed AI Engineer](https://www.indeed.com/viewjob?jk=a9e950dee3fc48d3) — University Of Washington
+### [Applied Scientist II— Robotics & Autonomous Lab, WW Sustainability](https://www.indeed.com/viewjob?jk=18cf1d8e9ebdfe4f) — Amazon.com
 - 📍 **Location:** Seattle, WA, USA
-- 💰 **Salary:** $122k–$134k/yr
+- 💰 **Salary:** $143k–$193k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
+- 🕒 **Posted:** 2026-12-31
 
-### [Data & AI Solutions Engineer](https://www.indeed.com/viewjob?jk=cea2bc6358e978dc) — Byclarity Technology & consulting
-- 📍 **Location:** Austin, TX, USA
-- 💰 **Salary:** $150–$160/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [Senior Staff ML Project Engineer](https://www.indeed.com/viewjob?jk=1fe4725bd9b55ec4) — CesiumAstro
-- 📍 **Location:** Austin, TX, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [Part-Time STEM Instructor – Coding, AI, Robotics & Engineering](https://www.indeed.com/viewjob?jk=71d90b4b855836ea) — QuintupleA Tutoring
-- 📍 **Location:** Mission Viejo, CA, USA
-- 💰 **Salary:** $20–$25/hr
-- **Work mode:** On-site
-- **Job type:** parttime, internship
-- 🕒 **Posted:** 2026-12-30
-
-### [Solution Architect - Solution Architect](https://www.indeed.com/viewjob?jk=02abce1124c3a815) — ServiceNow
-- 📍 **Location:** San Diego, CA, USA
-- 💰 **Salary:** $153k–$343k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [AI Solution Architect - Global Future Leaders Program (2027)](https://www.indeed.com/viewjob?jk=914783c59022bc23) — Lenovo
-- 📍 **Location:** Morrisville, NC, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [Firmware Engineer - AI System/OpenBMC](https://www.indeed.com/viewjob?jk=e7cf822f487c8791) — Hyve Solutions
-- 📍 **Location:** Portland, OR, USA
-- 💰 **Salary:** $214k–$290k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [Staff MLOps Engineer](https://www.indeed.com/viewjob?jk=a8266bfb36b3df38) — HCA Healthcare
-- 📍 **Location:** Nashville, TN, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [AI Software Engineer II (Credit)](https://www.indeed.com/viewjob?jk=3c7b96f7cc0362cd) — NCC/ProMax
-- 📍 **Location:** Remote, USA
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
-
-### [Senior Full Stack Python Engineer (Databricks & AI/GenAI)](https://www.indeed.com/viewjob?jk=bafd257f9fd96140) — NTT DATA
+### [Software Engineer III - Java, AI, AWS](https://www.indeed.com/viewjob?jk=245010132f34dba2) — JPMorganChase
 - 📍 **Location:** Atlanta, GA, USA
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-30
-
-### [Cybersecurity AI Product Engineer, Software Enterprise Products](https://www.indeed.com/viewjob?jk=b08b95d1ac67bf5f) — NVIDIA
-- 📍 **Location:** Santa Clara, CA, USA
-- 💰 **Salary:** $218k–$507k/yr
-- **Work mode:** Remote in-state eligible
+- **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
+- 🕒 **Posted:** 2026-12-31
 
-### [AI Engineer](https://www.indeed.com/viewjob?jk=e5bfda6d9f6e582c) — AUTOSTACK
+### [.NET Lead – (Gen AI,Azure,Angular)](https://www.indeed.com/viewjob?jk=d5271050e5bdf2a7) — Cognizant
+- 📍 **Location:** Atlanta, GA, USA
+- 💰 **Salary:** $70k–$117k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [Engineer Lead - Forward Deployment Engineer](https://www.indeed.com/viewjob?jk=9a1a44cbbc1d97fa) — Elevance Health
+- 📍 **Location:** Atlanta, GA, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-31
+
+### [Forward Deployed Engineer, GSOC](https://www.indeed.com/viewjob?jk=559f6404eff862c3) — HiveWatch
+- 📍 **Location:** El Segundo, CA, USA
+- 💰 **Salary:** $170k–$210k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [Senior AI Software Engineer](https://www.indeed.com/viewjob?jk=2d7e371b987113cc) — ChenMed
+- 📍 **Location:** Miami, FL, USA
+- 💰 **Salary:** $110k–$158k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [Solutions Architect - AI](https://www.indeed.com/viewjob?jk=0b4cab76f9f787ba) — Kinsale Management Inc
+- 📍 **Location:** Richmond, VA, USA
+- 💰 **Salary:** $155k–$170k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-31
+
+### [AI Engineer III](https://www.indeed.com/viewjob?jk=806b0e63f2528f80) — Propio LS LLC
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $150–$175/hr
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-12-31
+
+### [Senior AI Software Engineer - Agentic & Secure LLM](https://www.indeed.com/viewjob?jk=e7829a5bf8c5719f) — IntegraTouch
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $180k–$220k/yr
 - **Work mode:** Remote in-state eligible
 - **Job type:** contract
-- 🕒 **Posted:** 2026-12-29
+- 🕒 **Posted:** 2026-12-31
 
-### [Senior Data Scientist (5937)](https://www.indeed.com/viewjob?jk=446a9c121ba42032) — SMX
-- 📍 **Location:** Arlington, VA, USA
-- 💰 **Salary:** $120k–$160k/yr
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-30
-
-### [Sr Solutions Architect](https://www.indeed.com/viewjob?jk=3e737219440eb131) — BeyondTrust
+### [AI Engineer – Technology & Operational Transformation](https://www.indeed.com/viewjob?jk=a6bc66260dc427a7) — Ten West Partners
 - 📍 **Location:** Remote, USA
+- 💰 **Salary:** $80–$150/hr
 - **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-30
+- **Job type:** parttime, fulltime
+- 🕒 **Posted:** 2027-01-01
 
-### [Senior Solutions Architect, Large Scale AI Inference](https://www.indeed.com/viewjob?jk=0d845bd038c10ff9) — NVIDIA
-- 📍 **Location:** Santa Clara, CA, USA
-- 💰 **Salary:** $158k–$364k/yr
+### [Lead Engineer, AI Solutions & Benefits Technology](https://www.indeed.com/viewjob?jk=485a13a0b9f1ec0f) — Northstead Insurance
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $100k–$150k/yr
 - **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
+- 🕒 **Posted:** 2026-12-31
+
+### [Senior Customer AI Engineer - Token Factory](https://www.indeed.com/viewjob?jk=d2e4f793524d6479) — Nebius
+- 📍 **Location:** Austin, TX, USA
+- 💰 **Salary:** $210k–$262k/yr
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-12-31
+
+### [Forward Deployed Architect](https://www.indeed.com/viewjob?jk=83a17e176df198d9) — Kyndryl
+- 📍 **Location:** Dallas, TX, USA
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [Senior Research Engineer, Pre-training](https://www.indeed.com/viewjob?jk=cc16f314a0e08a42) — AssemblyAI
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $270k–$310k/yr
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-12-31
+
+### [Applied AI Solution Architect (Remote Opportunity)](https://www.indeed.com/viewjob?jk=4bb3f269eda85e6b) — VetsEZ
+- 📍 **Location:** Remote, USA
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01
+
+### [Solution Architect](https://www.indeed.com/viewjob?jk=e1a923a497897bcb) — UST
+- 📍 **Location:** Aliso Viejo, CA, USA
+- 💰 **Salary:** $144k–$215k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** parttime
+- 🕒 **Posted:** 2026-12-31
